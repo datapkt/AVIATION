@@ -51,7 +51,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
 - [Engineering Scale Plans and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
 - [Power and solar](https://datapkt.com/energy.html): drone inspection of transmission and distribution lines, substations, solar plants and wind farms; radiometric thermal and LiDAR; ISO 9712 Level 2 thermographer; clients include NTPC and Adani
-- [Drone solar plant inspection and thermography in India](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
+- [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
 - [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors, mines and terrain under vegetation; what sets LiDAR survey cost
 - [Photogrammetry](https://datapkt.com/photogrammetry.html): orthomosaics, DSMs, DTMs, contours and point clouds from drone photos tied to DGPS ground control
 - [Mining](https://datapkt.com/mining.html): stockpile volumes, pit, bench and haul road mapping, and progress monitoring with DTMs, DSMs, 3D models and volume reports
@@ -366,6 +366,8 @@ Our GIS team processes survey data in-house, so deliverables arrive on schedule.
 Every survey is tied to DGPS ground control points.
 ## Clientele
 Clients include National Highways Authority of India (NHAI), AIDPL, Apco Infratech, Border Roads Organisation (BRO), Ceigall India, Gawar Construction, Hillways Construction Company, MIC Mahamarg Infra Consultants, NHIDCL, PNC Infratech, RCL and Skylark.
+Send us the highway chainage or a KML of the stretch, and what you need: DPR survey, monthly drone video or construction monitoring. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
 Q: Can a drone survey replace a conventional topographic survey for a highway DPR?
 For most corridors, a drone survey tied to DGPS ground control points gives the base topography for a DPR faster than a fully manual survey. Areas under dense tree cover, structures and cross-drainage details are usually completed with DGPS or total station on the ground. The two methods are normally combined rather than one replacing the other.
@@ -493,6 +495,8 @@ drone pilots across India
 - Orthomosaic and terrain model, then a CAD yard plan or Engineering Scale Plan
 - Critical details checked on the ground before the drawing is submitted
 Read the railway yard and drainage plans case study , or see our ESP & DPR surveys . For new lines and doublings, see what a railway final location survey must deliver.
+Send us the section, station or yard and the drawings you need. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
 Q: Which company does drone surveys for railway projects in India?
 DATA PKT, a drone survey company in Gurugram, surveys railway yards and sections with drones, LiDAR and DGPS and prepares Engineering Scale Plans, yard plans and drainage designs. It has submitted 30 yard plans and 31 drainage plans for a railway division in eastern India and surveyed 32 yards for drainage design in Uttar Pradesh and Madhya Pradesh.
@@ -604,6 +608,8 @@ Bridge & Roof Co. (India) Ltd
 Government of India enterprise
 IRCON International
 Railway construction PSU
+Send us the station or yard name and the ESP or drainage plan you need. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
 Q: What is an Engineering Scale Plan (ESP)?
 An Engineering Scale Plan is a scaled drawing of a railway station yard or section showing tracks, points and crossings, platforms, buildings and other features in their true positions. Railways use ESPs to plan and approve yard remodelling, new lines and other works.
@@ -719,7 +725,7 @@ A list of every defect with its type, location, temperature difference and sever
 For power lines, see our transmission line drone inspection service and the 220/132 kV substation and lines case study . For solar, see how we QC thermography data on a 340 MWp plant .
 
 === https://datapkt.com/thermal-survey.html ===
-# Drone solar plant inspection and thermography in India
+# Drone solar plant inspection and thermography to IEC TS 62446-3
 In short: we carry out solar plant drone thermography and thermal surveys of substations and roofs with radiometric cameras. The report classifies each hotspot, cell, diode or string fault and tags it to its place in the plant, so the O&M team can find and fix it ( what the report should include ). Our thermal team includes a thermographer certified to ISO 9712 Level 2, and our power-sector clients include NTPC and Adani.
 ## At a glance
 IEC TS 62446-3
@@ -930,6 +936,8 @@ Every survey is tied to DGPS ground control points, so measurements and volumes 
 Our GIS engineers, drone pilots and software engineers work in shifts so survey data is processed without delay.
 ### Advanced Equipment
 Drones and sensors are chosen to suit each survey: camera, LiDAR, thermal or multispectral.
+Send us a KML of the site or corridor and the outputs you need: point cloud, DTM, contours or CAD. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
 Q: What is a drone LiDAR survey?
 LiDAR sends laser pulses from the drone and measures their return to build a dense 3D point cloud of the ground and everything on it. Because some pulses pass through gaps in vegetation, LiDAR can map the ground surface under trees.
@@ -1033,6 +1041,8 @@ Every survey is tied to DGPS ground control points, so measurements and volumes 
 Our GIS engineers, drone pilots and software engineers handle each project from flight to final deliverable.
 ### Advanced Equipment
 Drones and sensors are chosen to suit each survey: camera, LiDAR, thermal or multispectral.
+Send us a KML of the site and the outputs you need: orthomosaic, DSM, contours or 3D model. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
 Q: What is drone photogrammetry?
 Photogrammetry builds maps and 3D models from many overlapping aerial photos. Processing software matches points across the photos to produce an orthomosaic, a surface model and a 3D mesh.
@@ -4054,7 +4064,7 @@ A drone inspection tells you where the problems are. It does not fix them, and i
 - Flights follow the DGCA's Drone Rules, 2021: certified remote pilots, drones with a Unique Identification Number, and airspace checked on Digital Sky.
 For the wider picture of our power-sector work, including substations, solar plants and wind farms, see drone surveys for the power sector .
 ## Sources
-- ANSI/NETA Table 100.18 thermographic severity criteria, as explained in an ITC Level 2 study guide. open-exam-prep.com
+- ANSI/NETA MTS Table 100.18, Thermographic survey: suggested actions based on temperature rise, as reproduced in Fluke, Electrical inspections using thermal imaging (application note). media.fluke.com
 - Fluke, Using thermal imaging cameras for electrical inspections (load of at least 40 percent). www.fluke.com
 - National Green Tribunal, document quoting right-of-way widths and minimum conductor-to-tree clearances by voltage. www.greentribunal.gov.in
 Clearance values and severity bands are summarised for guidance; the CEA regulations, the line owner's own standards and the contract govern each line.
