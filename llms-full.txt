@@ -115,6 +115,10 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Landslide survey in India: methods, standards and what it costs](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
 - [Point cloud classification explained: LAS classes, ground filtering and QC](https://datapkt.com/insights/point-cloud-classification.html): ASPRS LAS 1.4 class codes, ground filtering methods and failure modes, QC checks, deliverables and what to specify when outsourcing
 
+## Products
+- [Products: DATA PKT software for infrastructure inspection](https://datapkt.com/products/)
+- [DATA PKT Solar Intelligence: drone thermography of solar plants with a client web portal](https://datapkt.com/products/solar-intelligence.html): every module checked, defects confirmed by an expert and classed as per IS 16960 (Part 3):2020 (identical to IEC TS 62446-3:2017), results on a secure portal with dashboard, WebGIS map and PDF, Excel, KML and GIS downloads
+
 ## Case studies
 - [Highway drone monitoring: more than 3 lakh km of data for authorities and contractors](https://datapkt.com/case-studies/highway-drone-monitoring.html): monthly DGPS-controlled photogrammetry and videography; about 35 km of imagery or 50 km of video a day per team; more than 70,000 km in FY 2026-27
 - [Yard plans and drainage plans for two railway divisions](https://datapkt.com/case-studies/railway-esp-yard-drainage-plans.html): 30 yard plans and 31 drainage plans for a division in eastern India, and drainage design for 32 more yards in UP and MP
@@ -722,7 +726,7 @@ Q: Can drones inspect live transmission lines and substations?
 Yes. Drones inspect towers, insulators, conductors and substation equipment from a safe distance without shutting down the line, using zoom and thermal cameras.
 Q: What does a solar thermography report include?
 A list of every defect with its type, location, temperature difference and severity, thermal and visual images of each one, and a plant map. See our guide to solar thermography reports for details.
-For power lines, see our transmission line drone inspection service and the 220/132 kV substation and lines case study . For solar, see how we QC thermography data on a 340 MWp plant .
+For power lines, see our transmission line drone inspection service and the 220/132 kV substation and lines case study . For solar, see DATA PKT Solar Intelligence , our solar inspection platform, and how we QC thermography data on a 340 MWp plant .
 
 === https://datapkt.com/thermal-survey.html ===
 # Drone solar plant inspection and thermography to IEC TS 62446-3
@@ -861,7 +865,7 @@ Q: How often should a solar plant be inspected by drone?
 At least once a year as part of routine O&M, plus a baseline at commissioning or handover, a survey after hail, high winds or an unexplained drop in yield, and one before a warranty claim. Older plants, plants with a history of faults and plants in hot, dusty climates gain from more frequent surveys, because comparing radiometric data from one survey to the next shows faults that are spreading.
 Q: Do the modules need to be cleaned before a thermal flight?
 No, but it helps to know when they were last cleaned. Soiling shows in the thermal image as soft-edged warm areas, and heavy soiling can hide other faults beneath it. Flying soon after a cleaning cycle makes it easier to tell soiling apart from defects; flying before cleaning shows where soiling is costing the most.
-See it in practice: how we checked drone thermography data from a 340 MWp solar plant before analysis , and our guide to what a solar thermography report contains .
+Results are delivered on DATA PKT Solar Intelligence , our client web portal with a dashboard, a WebGIS map of every defect and PDF, Excel and GIS downloads. See it in practice: how we checked drone thermography data from a 340 MWp solar plant before analysis , and our guide to what a solar thermography report contains .
 
 === https://datapkt.com/lidar-survey.html ===
 # LiDAR Drone Survey
@@ -5618,3 +5622,119 @@ Q: Why do RTK or ground control matter for a thermography report?
 The report locates each anomaly by block, string and module. Without RTK or ground control, image positions on this plant were off by several metres, which can place an anomaly on the wrong table or string. DATA PKT now specifies RTK or PPK, or ground control points, in every solar flight brief.
 Q: Is the thermography report complete?
 No. DATA PKT's QC identified the areas to be recaptured, and the partner flight crew agreed to re-fly them. The analysis and report are prepared only from data that passes the same checks.
+Our solar inspections now run on DATA PKT Solar Intelligence , which checks inspection conditions for every flight and keeps a report in DRAFT until review and conditions are complete.
+
+=== https://datapkt.com/products/ ===
+Home / Products
+Products
+# Software built by DATA PKT for infrastructure inspection
+The tools our own survey and inspection teams use, with a secure web portal where clients see the results.
+Solar PV inspection
+## DATA PKT Solar Intelligence
+Drone thermography that finds every faulty panel. Each defect is confirmed by an expert and classed as per IS 16960 (Part 3):2020, with results on a secure client web portal: dashboard, WebGIS map and PDF, Excel, KML and GIS downloads.
+Want to see how it would work on your plant? Send us the plant capacity, location and layout (KML or CAD), and we will reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
+
+=== https://datapkt.com/products/solar-intelligence.html ===
+Home / Products / DATA PKT Solar Intelligence
+Product · Solar PV inspection
+# DATA PKT Solar Intelligence: drone thermography with a client web portal
+Our own platform for solar panel inspection. A thermal and RGB drone survey finds every faulty module, experts confirm each defect as per IS 16960 (Part 3):2020, and the client sees the results on a secure web portal the day we publish them.
+By the DATA PKT solar inspection team · Published 30 November 2026
+In short: DATA PKT Solar Intelligence is the software DATA PKT built to run solar plant thermography from the field to the report. A radiometric thermal camera and an RGB camera cover the whole plant by drone. Every module is located on the plant's CAD layout and checked, an expert confirms each defect and gives it a class of abnormality from the Indian Standard, and the client's O&M team gets a repair list with a panel ID, an action, a GPS position and evidence images for every fault.
+Per panel
+each defect with panel ID, class, action, GPS and evidence images
+IS 16960 (Part 3)
+identical to IEC TS 62446-3:2017 [1]
+Web portal
+dashboard, WebGIS map, reports and downloads per project
+Offline processing
+field data stays on the survey disk; only reviewed results go online
+Client portal, WebGIS viewer. Sample project with synthetic data.
+## Why inspect a solar plant with drone thermography?
+Faulty modules lose generation quietly. Hotspots, failed bypass diodes, open strings and soiling cut output and can become a safety risk, and they are hard to see on foot across thousands of modules. A drone with a radiometric thermal camera and an RGB camera covers the whole plant in days, and every module is checked, not a sample.
+## How does DATA PKT Solar Intelligence work?
+One flow takes the survey from the field to a live client portal:
+- Account. DATA PKT sets up the client, the project and its portal logins.
+- Field survey. The drone pilot flies thermal and RGB. Images, flight logs, ground control points, SCADA and weather data all come back on one hard disk. No field data is uploaded online.
+- Process. Offline in our office: orthomosaics, the CAD layout on the map, and analysis of every panel.
+- Review. Experts confirm every defect and class it as per IS 16960 (Part 3).
+- Publish. Signed-in staff push only the reviewed results to the cloud.
+- Portal. The client sees a dashboard, a WebGIS map, reports and downloads for each project.
+## What data does the survey bring back?
+Input | Format and purpose | When
+Raw thermal images | Radiometric R-JPEG: temperatures per pixel | Always
+Raw RGB images | JPG: visual check and RGB orthomosaic | Always
+GCP file | CSV: point ID, easting, northing, height, CRS | If the images are not georeferenced
+Drone flight logs | Time, height and speed for each image | Always
+SCADA data | Inverter and string output on the survey day | Always
+Weather and site conditions | Irradiance, air temperature, wind and cloud for each flight | Always (IS 16960)
+Panel layout | CAD (DWG or DXF) or KML, plant boundary, SLD, string details | Always
+Module datasheet | Make, model, cell size, technology | Recommended
+RTK or PPK base data | RINEX from the base station | If PPK is used
+Inspection record | Team, camera calibration, safety briefing, synchronised clocks | Always (IS 16960)
+## What happens in the office app?
+The office app works in three steps: inputs, processing and publishing.
+- Inputs: paths, not uploads. The app points to each input on the survey disk or the office network and checks file counts, sizes, dates and the camera. If the images are not georeferenced, the GCP file becomes required and processing waits for it.
+- Processing runs offline. No internet is needed: the temperature orthomosaic, the RGB orthomosaic, the panel layout on the map and the defect analysis of every panel run on office hardware, so the client portal stays fast and light.
+- Publish with a personal login. Every team member signs in with their own login, and each published version records who published it. Only maps, findings, evidence and reports go online; only new files are sent, an interrupted upload resumes, and the client sees an update only when it is complete.
+Processing: orthomosaics, CAD layout and rule-based checks of every panel as background jobs.
+Thermal analysis: RGB and radiometric thermal side by side; zoom one map and the other follows.
+## How is each defect confirmed?
+An expert confirms every defect before it reaches a report. The review queue shows thermal and RGB crops of each finding with one-key decisions. Each finding carries an evidence level (verified in the field, confirmed in the raw images, or to check on site) and its class of abnormality and recommended action as per IS 16960 (Part 3).
+Expert review: thermal and RGB evidence for each finding. Sample project with synthetic data.
+## Which standard does the inspection follow?
+Every inspection is done as per IS 16960 (Part 3):2020, which the Bureau of Indian Standards lists as identical to IEC TS 62446-3:2017, the international specification for outdoor infrared thermography of PV modules and plants. [1] [2]
+Requirement | What we check
+Conditions | At least 600 W/m² irradiance, wind up to 4 Bft, cumulus cloud up to 2 okta, checked for every flight
+Camera | 8–14 µm band, 0.1 K sensitivity, calibration not older than two years
+Resolution | At most 3 cm per pixel, 5 × 5 pixels per cell, view angle above 30°
+Classes | Class of abnormality 1–3, with a recommended action for each defect
+Each report includes a clause-by-clause table that shows where the standard is met, and states any deviation openly.
+## What reports does the client get?
+- PDF inspection report: summary, conditions, block maps and an evidence sheet for each defect.
+- Excel, CSV and GIS: the full panel register, KML for field teams, GeoJSON and GeoPackage.
+- Readiness check: a report stays DRAFT until the review and the inspection conditions are complete.
+Reports and exports, with the readiness checklist. Sample project with synthetic data.
+## What does the client see on the web portal?
+- Project dashboard: confirmed defects, the severity split and the affected capacity at a glance, with findings grouped by class of abnormality.
+- WebGIS map: plant boundary, blocks and every panel coloured by its worst finding.
+- Anomaly table: filter by block, severity, class or defect type, and export to CSV.
+- GPS on each defect: the O&M team walks straight to the panel.
+- Secure access: a time-limited login for each client, and every access is logged. There is no self-registration.
+Client portal, project dashboard. Sample project with synthetic data.
+## Does a drone survey replace the ground team?
+No. The drone finds, and the ground team fixes. The drone scans every module and flags hotspots, bypass diodes, open strings, soiling, shading, cracked glass and vegetation, each on its panel with GPS. The ground team then goes only to the flagged panels and checks what a drone cannot see: cables and MC4 connectors under the panels, junction boxes, mounting, earthing, and IV-curve and insulation tests. Field verification is recorded against each defect on the portal, so the client sees what was confirmed and repaired, and when.
+Typical industry ranges for a 100 MW plant of about 2 lakh modules:
+Parameter | Manual ground survey (handheld IR) | Drone survey (thermal + RGB)
+Field time | 50–100 team-days | 3–5 flying days
+Daily output | 1–2 MW per team per day | 20–40 MW per drone per day
+Coverage | Usually a sample of modules | Every module
+Location of each fault | Row and string label, written by hand | Panel ID and GPS
+Report ready | 3–6 weeks | 1–2 weeks, on the web portal
+Year-on-year comparison | Depends on the technician | Same flight plan, panel by panel
+Cables, connectors, junction boxes under the panels | Yes, seen and touched directly | No, hidden from the air
+Electrical tests (IV curve, insulation) | Yes | No
+Mounting, earthing, torque checks | Yes | Visible damage only
+For more on the comparison, see drone vs manual solar panel inspection .
+## How do I get access?
+The DATA PKT admin creates your company account and the logins for each project. The quote is based on the plant size and the number and volume of images in the survey. Portal access opens when the results are published, and every repeat survey is added to the same account. Clients sign in at solar.datapkt.com with the client ID and password from their project administrator.
+Solar Intelligence runs our drone solar plant inspection service. See also how we QC thermography data on a 340 MWp plant and what a solar thermography report contains .
+## Sources
+- Bureau of Indian Standards, IS 16960 (Part 3):2020 / IEC 62446-3:2017, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography; degree of equivalence: identical under dual numbering. services.bis.gov.in
+- IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography. webstore.iec.ch
+Planning a thermography survey of your solar plant? Send us the plant capacity, location and layout (KML or CAD). We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
+## Frequently asked questions
+Q: What is DATA PKT Solar Intelligence?
+It is the software DATA PKT built for solar panel inspection. It takes a thermal and RGB drone survey from the field to the report: offline processing, analysis of every panel, expert review and a secure client web portal with a dashboard, a WebGIS map and downloads.
+Q: Which standard does the inspection follow?
+Every inspection is done as per IS 16960 (Part 3):2020, which is identical to IEC TS 62446-3:2017. Each report includes a clause-by-clause table showing where the standard is met and stating any deviation openly.
+Q: What does the client receive for each defect?
+Each defect has a panel ID, a class of abnormality from the Indian Standard, a recommended action, a GPS position and evidence images. Reports come as PDF, Excel, CSV, KML, GeoJSON and GeoPackage.
+Q: Is our raw survey data uploaded to the internet?
+No. All field data travels on one hard disk and is processed offline in the DATA PKT office. Only the reviewed results, meaning maps, findings, evidence and reports, are published to the client portal.
+Q: How do we get portal access?
+There is no self-registration. The DATA PKT admin creates your company account and a login for each project. Access opens when the results are published, is time-limited, and every access is logged.
+Q: Does a drone inspection replace the ground team?
+No. The drone checks every module and flags the faults; the ground team then goes only to the flagged panels to check what a drone cannot see, such as cables, connectors, junction boxes, earthing, and IV-curve and insulation tests.

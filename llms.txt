@@ -115,6 +115,10 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Landslide survey in India: methods, standards and what it costs](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
 - [Point cloud classification explained: LAS classes, ground filtering and QC](https://datapkt.com/insights/point-cloud-classification.html): ASPRS LAS 1.4 class codes, ground filtering methods and failure modes, QC checks, deliverables and what to specify when outsourcing
 
+## Products
+- [Products: DATA PKT software for infrastructure inspection](https://datapkt.com/products/)
+- [DATA PKT Solar Intelligence: drone thermography of solar plants with a client web portal](https://datapkt.com/products/solar-intelligence.html): every module checked, defects confirmed by an expert and classed as per IS 16960 (Part 3):2020 (identical to IEC TS 62446-3:2017), results on a secure portal with dashboard, WebGIS map and PDF, Excel, KML and GIS downloads
+
 ## Case studies
 - [Highway drone monitoring: more than 3 lakh km of data for authorities and contractors](https://datapkt.com/case-studies/highway-drone-monitoring.html): monthly DGPS-controlled photogrammetry and videography; about 35 km of imagery or 50 km of video a day per team; more than 70,000 km in FY 2026-27
 - [Yard plans and drainage plans for two railway divisions](https://datapkt.com/case-studies/railway-esp-yard-drainage-plans.html): 30 yard plans and 31 drainage plans for a division in eastern India, and drainage design for 32 more yards in UP and MP
