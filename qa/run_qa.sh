@@ -21,6 +21,7 @@ trap 'kill $P1 $P2 2>/dev/null' EXIT
 for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:8811/ && curl -s -o /dev/null http://127.0.0.1:8803/ && break; sleep 0.5; done
 export DP_SITE="$SITE" BASE_DIR="$BASE" EXPECT_DIFF="${EXPECT_DIFF:-$CHANGED}"
 # set EXPECT_DIFF='[]' yourself when a change must leave every page pixel-identical (speed work)
+# set EXPECT_SIZE='["page.html"]' when a layout change is meant to resize images on those pages (aspect ratio must stay)
 rc=0
 echo "== guard (content and structure) =="; python3 "$QA/guard.py" || rc=1
 echo "== SEO / AEO / GEO / LLMO checks =="; python3 "$QA/search_checks.py" || rc=1

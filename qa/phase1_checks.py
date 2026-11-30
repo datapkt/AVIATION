@@ -39,6 +39,8 @@ JS_A11Y = """() => ({
   unnamedLinks: [...document.querySelectorAll('a[href]')].filter(a => !a.textContent.trim() && !a.getAttribute('aria-label')
      && !a.querySelector('img[alt]:not([alt=""]),[aria-label],svg title')).map(a => a.getAttribute('href')).slice(0, 5) })"""
 
+EXPECT_SIZE = set(json.loads(os.environ.get('EXPECT_SIZE', '[]')))
+notes = []
 with sync_playwright() as p:
     b = p.chromium.launch()
     totals = {'base_collapsed': 0, 'cand_collapsed': 0, 'size_mismatch': 0}
@@ -72,8 +74,14 @@ with sync_playwright() as p:
                 fails.append(f'{page}: image count differs at width {(1440, 390)[wi]}'); continue
             for x, y in zip(bl, cl):
                 if x[3] and (abs(x[1] - y[1]) > 1 or abs(x[2] - y[2]) > 1):
+                    msg = f'{page} @{(1440, 390)[wi]}: {x[0]} live {x[1]}x{x[2]} vs new {y[1]}x{y[2]}'
+                    # EXPECT_SIZE: pages whose layout change is meant to resize images. Allowed only when the
+                    # image keeps its aspect ratio (within 1.5%); a stretched or squashed image still fails.
+                    same_ratio = x[2] and y[2] and abs((x[1] / x[2]) / (y[1] / y[2]) - 1) < 0.015
+                    if page in EXPECT_SIZE and same_ratio:
+                        notes.append('NOTE expected resize ' + msg); continue
                     totals['size_mismatch'] += 1
-                    fails.append(f'{page} @{(1440, 390)[wi]}: {x[0]} live {x[1]}x{x[2]} vs new {y[1]}x{y[2]}')
+                    fails.append(msg)
         if a['mains'] != 1: fails.append(f'{page}: {a["mains"]} main landmarks')
         if a['unnamedFields']: fails.append(f'{page}: unnamed form fields {a["unnamedFields"]}')
         if a['untitledFrames']: fails.append(f'{page}: {a["untitledFrames"]} iframe(s) without title')
@@ -81,5 +89,6 @@ with sync_playwright() as p:
         print(f'{page}: collapsed live {bc} -> new {cc}; main {a["mains"]}', flush=True)
     b.close()
 print(json.dumps(totals))
+if notes: print('\n'.join(notes))
 print('\n'.join(fails) if fails else 'PHASE 1 CHECKS: PASS')
 sys.exit(1 if fails else 0)
