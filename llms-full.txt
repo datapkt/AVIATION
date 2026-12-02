@@ -52,8 +52,8 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Engineering Scale Plans and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
 - [Power and solar](https://datapkt.com/energy.html): drone inspection of transmission and distribution lines, substations, solar plants and wind farms; radiometric thermal and LiDAR; ISO 9712 Level 2 thermographer; clients include NTPC and Adani
 - [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
-- [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors, mines and terrain under vegetation; what sets LiDAR survey cost
-- [Photogrammetry](https://datapkt.com/photogrammetry.html): orthomosaics, DSMs, DTMs, contours and point clouds from drone photos tied to DGPS ground control
+- [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors and terrain under vegetation; when LiDAR beats photogrammetry; how accuracy is reported (RMSE at checkpoints); the Assam LiDAR specification; what sets LiDAR survey cost
+- [Photogrammetry](https://datapkt.com/photogrammetry.html): orthomosaics, DSMs, DTMs, contours, point clouds and 3D meshes from drone photos tied to DGPS ground control; deliverables with formats; accuracy proved at independent checkpoints (RMSE)
 - [Mining](https://datapkt.com/mining.html): stockpile volumes, pit, bench and haul road mapping, and progress monitoring with DTMs, DSMs, 3D models and volume reports
 - [Water resources](https://datapkt.com/water-resource.html): drone surveys of rivers, lakes, canals and irrigation systems; topographic maps, depth and volume data, water quality readings, flood zone maps and 3D models
 - [Bathymetry](https://datapkt.com/bathymetry.html): drone-mounted sonar mapping of river, lake, reservoir and coastal beds; depth contours, volumes, point clouds and 3D surface models
@@ -82,6 +82,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Free drone GSD calculator](https://datapkt.com/tools/gsd-calculator.html): ground sample distance, image footprint and the flight height for a target GSD, with camera presets
 - [Free checkpoint RMSE calculator](https://datapkt.com/tools/rmse-calculator.html): paste surveyed and map coordinates or residuals to get RMSE in X, Y and Z, horizontal RMSE (RMSEr), mean error per axis and the largest residual
 - [Transmission line and substation survey and design](https://datapkt.com/transmission-line-substation-design.html): alternate routes and feasibility report, drone maps on khasra maps for land acquisition, detailed route survey with tower spotting, substation GAD and SLD
+- [Transmission line survey](https://datapkt.com/transmission-line-survey.html): route surveys for new overhead lines (33 kV to 765 kV scope); three alternate routes mapped by drone photogrammetry and compared on khasra maps; right of way; detailed survey with profile, tower spotting, tower and crossing schedules; deliverables and formats; about 100 km of corridor a day per drone team
 - [Drone transmission line inspection services](https://datapkt.com/transmission-line-drone-inspection.html): inspection of energised lines; patrol vs detailed tower inspection; zoom visual, radiometric thermal and LiDAR; hotspot grading (ANSI/NETA bands, 40%+ load); span-wise clearance measured against the owner's thresholds; tower-wise defect register; 10 to 15 towers a day per crew
 - [Landslide and slope stability investigation and protection design](https://datapkt.com/landslide-slope-stability.html): drone LiDAR, seismic refraction tomography and geological mapping (RMR, GSI, SMR) in one ground model; stability analysis, hazard zonation and slope protection design
 - [Seismic refraction survey and tomography (SRT)](https://datapkt.com/seismic-refraction-survey.html): soil thickness, depth to rock and weak zones for slopes, roads, tunnels, dams and foundations, read with drone LiDAR
@@ -871,7 +872,7 @@ Results are delivered on DATA PKT Solar Intelligence , our client web portal wit
 # LiDAR Drone Survey
 In short: DATA PKT is a LiDAR drone survey company in Gurugram. We fly drone LiDAR over highway, railway and power line corridors , mines and terrain under vegetation, and deliver classified point clouds, DTM, DSM and contours ready for CAD and GIS. LiDAR survey cost is set by the area or corridor length, point density, ground control, vegetation and deliverables ( how survey cost is worked out ).
 Drone LiDAR survey uses a laser scanner on a drone to capture accurate, detailed 3D data of the ground and everything on it. It is faster and cheaper than traditional survey, especially in difficult or inaccessible terrain.
-At DATA PKT Infra & Geomatics, we provide secure drone operations to ensure quick data collection, low-cost aerial lidar scanning, and top-notch positional accuracy. We specialize in providing professional drone LiDAR surveying services to meet the diverse needs of our clients. Here's how we deliver value through our service:
+Below: how a drone LiDAR survey runs with us, what it delivers, when it is the right choice over photogrammetry, and how its accuracy is proved.
 Data collection
 To collect data, LiDAR uses a specialized sensor that emits pulses of light and measures the time it takes for these signals to bounce back, allowing it to create incredibly detailed 3D maps of land and terrain with pinpoint accuracy.
 Our drones carry survey-grade LiDAR sensors that record dense, accurate 3D points of the ground, vegetation, buildings and other features.
@@ -881,8 +882,8 @@ Efficient Data Acquisition Our pilots fly pre-planned flight paths, which lets u
 Data Processing
 After data capture, we process the raw LiDAR data using specialised software to generate detailed point clouds. Our team applies sophisticated algorithms to clean, filter, and classify the point cloud data, enhancing its accuracy and usability for various applications.
 The LiDAR chain. A single pulse can return several times as it passes through vegetation. The last returns reach the ground, which is why LiDAR can map terrain under trees.
-## Lidar Deliverables
-Depending on the particular objectives and specifications of a project, our drone LiDAR (light detection and ranging) technology offers a broad range of outcomes. Our LiDAR outputs offer the potential to provide extremely accurate and detailed topography data that is useful for a wide range of applications across various sectors. The following are potential deliverables we provide:
+## What does a drone LiDAR survey deliver?
+A drone LiDAR survey delivers a classified point cloud and the models built from it: a bare-earth DTM, a DSM, contours and cross-sections, usually with an orthomosaic from the camera flown alongside and an accuracy report. Formats are agreed in the scope so the data opens directly in your CAD, GIS or design software.
 Deliverable | What it shows | Format
 Classified point cloud | Every laser return as a 3D point, classified as ground, vegetation, buildings or wires | LAS, LAZ
 DTM | The bare ground, with buildings and vegetation removed | GeoTIFF
@@ -890,6 +891,7 @@ DSM | The ground together with everything on it, such as buildings and trees | G
 Contours and cross-sections | Lines of equal height and sections cut from the terrain model | DWG, DXF, SHP
 Orthomosaic | A measurable true-colour map from the camera flown with the scanner | GeoTIFF; KMZ for quick viewing
 Volume calculations | Stockpile and earthwork volumes measured from the point cloud | Agreed per project
+Span-wise clearance table (power lines) | Closest measured distance from conductor to ground, trees and structures in each span | XLSX
 Accuracy report | Checkpoint errors (RMSE) in X, Y and Z | PDF
 ## Orthomosaic map
 Drone photographs are corrected for distortion and merged into a precise orthomosaic. Every pixel carries X and Y coordinates, so distances and areas can be measured directly from the map.
@@ -903,37 +905,40 @@ A DTM (Digital Terrain Model) is the bare-earth surface. It is built only from t
 Contour lines are generated from the DTM at the contour interval the project needs, showing the shape of the ground across the surveyed area.
 ## Volume Calculations
 Drone LiDAR can be used to calculate the volume of materials, such as soil, rock, and gravel, with a high degree of accuracy. This information can be used for a range of applications, including mining, construction, and environmental studies.
-## LIDAR is used for Infrastructure
-Lidar drones play a pivotal role in infrastructure development and maintenance. They are used to create precise 3D models of roads, bridges, and other critical infrastructure. These models aid in design, construction, and monitoring, ensuring safety and efficiency.
-Topographic analysis and site monitoring
-On construction sites, LiDAR gives engineers a detailed 3D model of the ground, showing topography, hazards and unstable areas before work starts, which informs foundation types, excavation and site layout.
-Better knowledge of the site means better-matched foundations, less excavation and safer, faster construction.
-Infrastructure monitoring
-For pipelines, turbines and power lines, LiDAR drones let inspectors find cracks, deformation and other defects remotely, without hazardous and slow in-person inspection.
-The data helps maintenance teams prioritise repairs, plan schedules and reduce the risk of unexpected failures and downtime.
-## Mining
-## Slope stability analysis
-LiDAR technology is used in mining locations to analyse slope stability. By identifying high walls and unstable slopes, it lowers the chance of collapse. This proactive approach to safety reduces the possibility of catastrophic accidents, which can be especially serious in mining environments, and improves worker safety.
-## Exploration and mapping of minerals
-Mineral mapping and mineral exploration can be assisted by LiDAR technology. It provides geologists with useful information for planning future exploration endeavours and streamlining mining operations by helping them locate possible mineral deposits and map those that already exist. The sustainable management of mineral resources depends on this data.
-## Stockpile volume measurement
-For accurate estimation of the amount of material placed in mining operations, LiDAR drones are essential. Accurate data is crucial for inventory management since it provides sufficient reserves and lowers the possibility of running out of essential products. Additionally, it facilitates effective resource allocation and logistics.
-## Forestry
-## Forest mapping
-LiDAR drones provide detailed 3D models of forests that provide details about the diversity and basic structure of the forests. Ecosystem knowledge and preservation are made easier by this data. It enables foresters to choose conservation techniques and land use with knowledge, safeguarding the environment in the process. The examination of tree density in forests is made faster by LiDAR data. Identification of heavily populated areas and support for thinning and harvesting decisions are made possible by this method. Workers in forestry can increase timber output and support sustainable forest management techniques by enhancing tree density.
-## Construction
-LiDAR drones help the construction sector generate highly accurate 3D models of construction sites. This increases construction efficiency by allowing conflict resolution, progress tracking, and project planning.
-3D Modeling of construction areas
-Repeat LiDAR surveys during construction produce 3D models of the site before and during works, giving contractors, engineers and architects one shared picture to plan from.
-With access to precise topographic data, stakeholders can proactively identify potential issues, monitor progress, and make data-driven decisions, ensuring projects are completed on time, within budget, and to the required quality standards. The adoption of LiDAR drones in construction site monitoring has led to a significant reduction in errors, improved communication among stakeholders, and increased efficiency. By harnessing the power of LiDAR technology, construction professionals can drive innovation, ensure successful project outcomes, and set new benchmarks for excellence in construction. The use of LiDAR drones has become an essential tool in modern construction, enabling professionals to build with precision, accuracy, and confidence.
-## Geology
-## Geological survey
-LiDAR drones conduct geological surveys, providing precise topographic data for analyzing the earth's surface. This crucial information helps understand geological conditions and features, making LiDAR technology a valuable tool for exploration and research. It aids in identifying structures, monitoring changes, and informing decisions in fields like mining, engineering, and environmental science.
-## Landslide risk estimation
-LiDAR technology plays a critical role in monitoring unstable slopes and assessing landslide risk. The data collected helps identify potential landslide locations, enabling the development of mitigation strategies to protect infrastructure and communities. This information is vital for informing measures to prevent or minimize landslide damage and ensure public safety.
+## When does LiDAR beat photogrammetry?
+LiDAR is the better choice where vegetation hides the ground, where thin objects such as power line conductors must be measured, and where the terrain model has to be right under crops, scrub or forest. On open, hard ground, photogrammetry with good ground control usually gives a comparable terrain model at lower cost, plus a true-colour orthomosaic.
+Site or question | Usual choice | Why
+Ground under trees, scrub or tall crops | LiDAR | Some laser pulses pass through gaps in the canopy and return from the ground; photos only see the top surface
+Power line conductors, earth wires, sag and clearance | LiDAR | Laser returns come back from thin wires; photogrammetry does not reconstruct them reliably
+Hill slopes and landslide corridors with vegetation | LiDAR | Slope geometry, scarps and cracks are needed on the bare-earth surface
+Open, hard ground: highways, yards, quarries, plots | Photogrammetry | Comparable terrain accuracy with good ground control, at lower cost
+A readable map for land, planning or progress | Photogrammetry | Gives a true-colour orthomosaic that can be measured and read
+Corridors that mix open and vegetated ground | Both | LiDAR for the ground and wires, the camera for the orthomosaic, often from one flight
+Our LiDAR vs photogrammetry guide sets out the evidence behind each row, and the photogrammetry service page covers the camera side.
+## How accurate is a drone LiDAR survey?
+Accuracy depends on the sensor, flying height, trajectory processing and ground control, so we agree a target in the scope and prove it afterwards. Accuracy is reported as RMSE at independent checkpoints held out of the adjustment, following the ASPRS Positional Accuracy Standards (Edition 2, 2023), with vegetated ground tested separately from open ground.
+- Ground control: GCPs on flat, hard surfaces such as road pavement and culvert tops, used to remove vertical bias between strips and flights.
+- Checkpoints: measured like GCPs from the same DGPS network, spread along the full length and never used in the adjustment.
+- Report: RMSE in X, Y and Z, the number of checkpoints, and separate open-ground and vegetated results. See how accurate is a drone survey? and the RMSE calculator .
+## LiDAR on our projects
+On a slope stability investigation of a road corridor of about 66 km in Assam, we flew RTK/PPK survey-grade drone LiDAR over a corridor about 100 m wide, alongside seismic refraction and geological mapping. The published specification for that survey was:
+Item | Specification
+Flying height | 60–80 m above ground
+Flight lines | 3 lines over the ~100 m corridor
+Point density | At least 100 points per m², with multiple returns for a bare-earth DTM under vegetation
+Accuracy target | 5 cm RMSE vertical (ASPRS 2023)
+Control | About 70 ground control points and at least 30 independent checkpoints
+Outputs | Classified point cloud, DTM and DSM, contours, orthophoto and cross-sections
+Read the slope stability investigation in Assam for the flight design, control layout and how the LiDAR fed the stability analysis.
+## Where do we use drone LiDAR?
+We fly drone LiDAR where the ground is hidden or wires must be measured: power line corridors, hill roads and landslide slopes, and highway or railway corridors through vegetation. On most highway, railway and hill-road projects we combine it with a camera. For mine and stockpile volumes, photogrammetry usually does the job.
+- Transmission line route surveys and clearance checks on energised lines
+- Landslide and slope stability investigations
+- Highway and railway corridors for DPR and ESP surveys where vegetation covers the ground
+- Vegetated benches and dumps on mines , alongside photogrammetry for volumes
 ## Our Features
 ### Fast Data Delivery
-Our dedicated team of GIS experts works tirelessly to swiftly process and analyze drone survey data, ensuring prompt delivery, often ahead of schedule.
+Our in-house GIS team processes drone survey data quickly, so deliverables reach clients on schedule.
 ### Survey-Grade Accuracy
 Every survey is tied to DGPS ground control points, so measurements and volumes can be relied on.
 ### Team of Experts
@@ -958,30 +963,21 @@ A KML or map of the area or corridor, the accuracy and point density required, t
 See drone LiDAR on a real project: the slope stability investigation in Assam , and when to choose LiDAR over photogrammetry .
 
 === https://datapkt.com/photogrammetry.html ===
-# Drone Photogrammetry
+# Drone Photogrammetry Survey
 In short: drone photogrammetry turns overlapping aerial photos, tied to DGPS ground control points, into measurable maps. Our in-house GIS team delivers orthomosaics, DSMs, DTMs, contours and point clouds for highway, railway, mining, urban and environmental projects. Accuracy depends on ground sample distance and control (see our accuracy guide and GSD calculator ).
 Photogrammetry builds a map of an area from many overlapping photographs. A camera on a drone or aircraft points straight down or at a steep angle and captures images from different positions, each overlapping the next. The overlap is what allows measurements to be calculated from the images.
 The variation in perspective among the photos is key to this process. By analyzing how specific points or features appear differently in each image, photogrammetry software can perform "image matching." This technique correlates corresponding points in multiple photos, enabling the creation of a detailed 3D model from a sequence of 2D images.
 We handle the full photogrammetry workflow: flight planning, image capture tied to DGPS ground control points, and processing by our in-house GIS team. Outputs include orthomosaics, DSMs, DTMs, contours and point clouds for infrastructure, environmental and urban planning work.
-At DATA PKT Infra & Geomatics, we help with the following photogrammetry steps:
-## Data Acquisition
-Planning and Preparation
-- Define project objectives and requirements.
-- Identify survey area and assess potential obstacles.
-- Determine optimal flight path and altitude.
-- Ensure 80% image overlap for accurate orthophoto creation.
-- Check weather conditions and obtain necessary permits.
-Equipment Setup
-- Ensure drone and camera are in good working condition.
-- Calibrate drone sensors and cameras.
-- Install and configure additional hardware (e.g., GPS).
-Camera Model Optimization
-Camera calibration calculates camera specifications using photos of a 3D object with a geometrical pattern (e.g., checkerboard). Calibration types include Full, Field, Self, and Auto.
-- Full calibration sets up a specific camera calibration project.
-- Field calibration optimizes the camera during normal project processing.
-- Self-calibration adjusts camera parameters for each photo individually.
-- Auto calibration integrates with Smart Orientation for field calibration.
-## GCP (Ground control points)
+## How does a drone photogrammetry survey work?
+A drone flies planned lines over the site, taking overlapping photos at a ground sample distance (GSD) set by the accuracy needed. Ground control points measured by DGPS tie the photos to real coordinates. Software then builds the point cloud, surface models and orthomosaic, and independent checkpoints test the result.
+- Scope: the site or corridor KML, the purpose of the map, the accuracy and coordinate system required, and the deliverables.
+- Flight plan: GSD from the camera and flying height (try the GSD calculator ), overlap, flight lines and terrain following; every stretch checked on the Digital Sky airspace map.
+- Ground control: a DGPS control network, then ground control points and separate checkpoints set out before the flight.
+- Flying: one team covers about 5 sq km of area survey a day, with the photos and flight logs checked on site before the team leaves.
+- Processing: aerial triangulation, dense matching, DSM, ground-filtered DTM, orthomosaic, contours and CAD or GIS layers, by our in-house GIS team.
+- Checks and delivery: accuracy tested at the checkpoints, the accuracy report written, and the data delivered in the agreed formats.
+The photogrammetry chain. Each output is built from the one before it, and the checkpoint QA at the end tests the whole chain against points the adjustment never saw.
+## What are ground control points (GCPs)?
 Ground control points (GCPs) are marked points on the ground with surveyed coordinates. Because each one can be located precisely in the aerial images, a few GCPs are enough to tie a large survey area to real-world coordinates.
 Any feature that is clearly visible in the photos can serve as a GCP. Most are checkerboard-style targets, because the pattern leaves no doubt about the exact centre of the point.
 ### Is it always necessary to use GCP?
@@ -993,37 +989,26 @@ GCP coordinates are fixed on the ground with instruments such as DGPS and total 
 Automatic tie points are features that the software detects in several overlapping photos. They are used to stitch the images together.
 Any immediately identifiable place that appears in several photos, such as the corner of a building or a road, can be used as a manual tie point.
 Manual tie points can assist in enhancing a project's relative accuracy, but they can't help with absolute precision because their location in space isn't known.
-## Flight Execution
-- Conduct a pre-flight check to verify all systems are functioning correctly.
-- Launch the drone and follow the planned flight path, adjusting altitude and camera settings as needed.
-- Capture overlapping aerial images with sufficient ground coverage and detail.
-- Maintain communication and monitor the drone's position and battery life throughout the flight.
-- Ensure the drone returns to the home point or a safe landing location with ample battery reserve.
-- Post-flight inspection to assess drone condition and review any captured data for quality.
-- Transfer and back up all aerial images and data to a secure storage location.
-- Analyze the captured images to create a detailed map or 3D model of the surveyed area.
-- Download and back up all captured images and flight data immediately after landing.
-- Regularly check the weather conditions and adjust the flight plan if necessary.
-## Data Processing
-- Transfer the captured imagery to a computer or processing device.
-- Use specialized photogrammetry software to stitch together the individual images into a cohesive mosaic.
-- Apply algorithms to triangulate image features and generate a dense point cloud representing the surveyed area.
-- Generate orthomosaics, digital surface models (DSMs), and other derived products from the processed data.
-- Validate the accuracy of the generated models by comparing them with ground control points (GCPs) or known reference data.
-- Perform quality checks on the orthomosaics and DSMs to identify and correct any artifacts or inconsistencies.
-- Export the processed data into various formats suitable for different applications and software platforms.
-- Integrate the geospatial data with GIS software for further analysis and visualization.
-The photogrammetry chain. Each output is built from the one before it, and the checkpoint QA at the end tests the whole chain against points the adjustment never saw.
-## Data Quality Control and Analysis
-- Validate the accuracy and completeness of the generated 3D models and maps.
-- Conduct any necessary adjustments or corrections to improve the quality of the data.
-- Perform measurements, analysis, and interpretation of the photogrammetric outputs to extract relevant information.
-- Share the validated models and maps with stakeholders for feedback and further insights.
-- Use the extracted measurements to inform project design and planning decisions.
-- Document the methodologies and workflows used in the photogrammetric process for reproducibility and future reference.
-- Train client teams to use the photogrammetry outputs.
-- Keep processing methods and software up to date to improve quality and turnaround.
-## Deliverables
+## How accurate is drone photogrammetry, and how is it proved?
+Accuracy depends on the GSD, the camera, the overlap and the ground control, so there is no single figure for every job. We agree an accuracy target with you from the GSD and the purpose of the map, then prove it at independent checkpoints that were never used in processing. The accuracy report gives RMSE in X, Y and Z.
+- Control network: GCPs and checkpoints are measured by DGPS from one control network, in the coordinate and height system of the project.
+- GCP layout: spread across area sites; on roads, railways and other corridors, placed in a zigzag on both sides of the alignment rather than along one edge.
+- Checkpoints: measured like GCPs but held out of the adjustment. The ASPRS Positional Accuracy Standards (Edition 2, 2023) ask for at least 30 checkpoints for a product accuracy assessment.
+- Accuracy report: RMSE in X, Y and Z at the checkpoints, the number of checkpoints, and each residual, with open, hard ground reported separately from vegetated ground.
+- Where photos cannot see the ground: under trees, tall crops or scrub, photogrammetry measures the top of the vegetation, so we recommend drone LiDAR for those areas.
+More detail: how accurate is a drone survey? , the RMSE calculator , topographic and contour survey by drone , and LiDAR vs photogrammetry .
+## What does a photogrammetry survey deliver?
+A drone photogrammetry survey delivers a measurable orthomosaic, a surface model (DSM), a bare-ground terrain model (DTM), contours, a point cloud and, where needed, a textured 3D mesh, volumes and CAD or GIS layers, with an accuracy report. Formats are agreed in the scope so the data opens in your software.
+Deliverable | What it shows | Typical format
+Orthomosaic | A distortion-free, measurable photo map of the site | GeoTIFF; KMZ for quick viewing
+DSM | The ground with buildings, trees and other features on it | GeoTIFF
+DTM | The bare ground, with features filtered out | GeoTIFF
+Contours and sections | Lines of equal height and cross-sections cut from the DTM | DWG, DXF, SHP
+Point cloud | Every matched point with X, Y, Z and colour | LAS, LAZ
+Textured 3D mesh | Surfaces, walls and edges of the site in 3D | OBJ or another agreed 3D format
+CAD and GIS layers | Roads, buildings, drains, utilities and other features drawn from the orthomosaic | DWG, DXF, SHP or GeoPackage
+Volumes | Stockpile and cut-and-fill quantities | XLSX with a PDF report
+Accuracy report | Checkpoint errors (RMSE) in X, Y and Z | PDF
 ## Orthomosaic map
 Drone photographs are corrected for distortion and merged into an orthomosaic map. Each pixel carries 2D geographic coordinates (X, Y), so horizontal distances and areas can be measured directly from the map.
 ## 3D Point Cloud
@@ -1034,8 +1019,14 @@ A DSM (Digital Surface Model) represents the ground together with everything on 
 A DTM (Digital Terrain Model) represents the bare ground, with buildings and vegetation removed . It is produced from low-altitude imagery taken with a geometrically calibrated camera, and each pixel stores X, Y and the ground elevation (Z).
 ## Contour map
 Contour maps are generated from the DTM or DSM at the interval the project requires, showing the shape of the ground across the surveyed area. See how to choose the interval in our guide to topographic and contour survey by drone .
-## 3D Textured Mash
+## 3D Textured Mesh
 A 3D textured mesh built from drone imagery shows the site's surfaces, walls and edges in detail, giving a complete view of the area for analysis and project planning.
+## Photogrammetry on our projects
+Drone photogrammetry is the base of most of our survey work. These case studies show how it is used, from the flight to the drawing:
+- Highway drone monitoring : monthly flights along the same path, tied to DGPS ground control, turned into georeferenced maps and a monthly record of progress.
+- Railway yard and drainage plans : an orthomosaic and terrain model of each yard, with yard plans and drainage designs drafted from them.
+- 220/132 kV substation and lines, Uttar Pradesh : corridor maps of three alternate routes per line, laid over khasra maps. See our transmission line survey service.
+- Groundwater recharge, Mahendragarh : corridors surveyed with drones and DGPS, and the recharge system designed on that survey.
 ## Our Features
 ### Fast Data Delivery
 Our in-house GIS team processes drone survey data quickly, so deliverables reach clients on schedule.
@@ -2850,7 +2841,7 @@ Survey and design decide where each tower stands and how the line crosses every 
 ## Why drones are faster
 A ground survey with DGPS and total station measures one point at a time, so a long corridor takes weeks. A DATA PKT drone team captures around 5 sq km of survey data in a day , which is then mapped and analysed in the office.
 On a linear corridor such as a highway, one team captures about 35 km of drone imagery for photogrammetry, or about 50 km of aerial video, in a day , and DATA PKT has more than 20 drone pilots (a team of about 22) to put in the field. Ground instruments are still used, but only where they matter most: for the control points that fix the map to real coordinates, for checkpoints that prove the accuracy, and for detail the drone cannot see.
-See the service: transmission line and substation survey and design , and, for lines in service, our guide to drone inspection of transmission lines .
+See the services: transmission line survey and transmission line and substation design , and, for lines in service, our guide to drone inspection of transmission lines .
 Send us the site KML or chainage and the outputs you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -4059,7 +4050,7 @@ A drone inspection tells you where the problems are. It does not fix them, and i
 - No compliance certificate. We measure clearances and report them against the thresholds you give us; the decision on compliance stays with the line owner.
 - No tree cutting. We produce the trimming list by span; the trimming is done by others.
 ## What we can show you
-- Energised transmission line inspection is one of our services, alongside transmission line and substation survey and design for new lines.
+- Energised transmission line inspection is one of our services, alongside transmission line route surveys and substation design for new lines.
 - In detailed inspection, one crew typically covers 10 to 15 pylons a day.
 - On linear corridors, we map about 100 km a day by drone photogrammetry.
 - Our thermal team includes a thermographer certified to ISO 9712 Level 2.
@@ -4451,6 +4442,7 @@ In short: we deliver the survey and design inputs a new transmission line and su
 - Desk study on toposheets, satellite imagery, revenue and forest maps
 - Three alternate routes flown with drone photogrammetry, so they are compared on current ground conditions
 - Comparative feasibility report: length, angle points, crossings, forest, settlements and right-of-way sensitivity, with a techno-economic recommendation
+The full route survey scope, with deliverables and formats, is on our transmission line survey page.
 ## Drone maps on khasra maps
 Revenue maps show plot boundaries and numbers but are often outdated. Our drone orthomosaic shows what is on the land today. Superimposed, they show which plots each route and tower would use and whether the land is residential, commercial, agricultural or forest. Land acquisition and right-of-way planning starts from facts, and the best route is easy to see.
 Khasra maps in GIS, ready to be overlaid with current drone maps of the corridor.
@@ -5383,6 +5375,9 @@ Infrastructure
 ### Engineering Scale Plans and DPR surveys
 Drone, LiDAR and GIS surveys that produce Engineering Scale Plans, yard plans and DPR survey inputs.
 Infrastructure
+### Transmission line survey
+Three alternate routes by drone on khasra maps, right of way, profiles, tower spotting, and tower and crossing schedules.
+Infrastructure
 ### Transmission line and substation design
 Route surveys with alternate routes, drone maps on khasra maps, tower spotting, and substation GAD and SLD.
 Infrastructure
@@ -5723,6 +5718,20 @@ Solar Intelligence runs our drone solar plant inspection service. See also how w
 ## Sources
 - Bureau of Indian Standards, IS 16960 (Part 3):2020 / IEC 62446-3:2017, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography; degree of equivalence: identical under dual numbering. services.bis.gov.in
 - IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography. webstore.iec.ch
+## On this page
+- How it works
+- Survey inputs
+- Office app
+- Expert review
+- IS 16960 standard
+- Reports
+- Client web portal
+- Drone and ground team
+- Getting access
+- FAQ
+Existing clients sign in with the ID from their project administrator.
+Send an enquiry
+Client sign-in
 Planning a thermography survey of your solar plant? Send us the plant capacity, location and layout (KML or CAD). We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -5738,3 +5747,101 @@ Q: How do we get portal access?
 There is no self-registration. The DATA PKT admin creates your company account and a login for each project. Access opens when the results are published, is time-limited, and every access is logged.
 Q: Does a drone inspection replace the ground team?
 No. The drone checks every module and flags the faults; the ground team then goes only to the flagged panels to check what a drone cannot see, such as cables, connectors, junction boxes, earthing, and IV-curve and insulation tests.
+
+=== https://datapkt.com/transmission-line-survey.html ===
+Home / Services / Transmission line survey
+Service · Power
+# Transmission line survey company in India
+Route surveys for new overhead lines: three alternate routes flown by drone, compared on current maps laid over khasra (revenue) maps, then a detailed survey of the approved route with the profile, tower spotting inputs and schedules the line design needs.
+By the DATA PKT survey team · Published 2 December 2026
+In short: DATA PKT surveys routes for new transmission lines across India. We map three alternate routes by drone photogrammetry, lay the maps over khasra maps to show which plots and land uses each route affects, recommend a route, and then survey the approved route in detail for the longitudinal profile, tower spotting, and tower and crossing schedules.
+3 routes
+alternate routes mapped and compared for each line
+≈100 km
+of linear corridor a day by drone photogrammetry, per team
+≈5 sq km
+of area survey a day, per team
+20+ pilots
+DGCA-certified drone pilots to put in the field
+## What does a transmission line survey include?
+A transmission line survey fixes where a new overhead line will run and gives the designer the ground data to place its towers. It starts with a desk study and alternate routes, compares them on current maps, then surveys the approved route in detail for the profile, tower spotting, schedules, crossings and right of way.
+The work runs in two stages, at two levels of accuracy:
+- Route selection (reconnaissance). Desk study on toposheets, satellite imagery, revenue and forest maps; three alternate routes mapped by drone photogrammetry; a comparative feasibility report with a recommended route.
+- Detailed survey of the approved route. DGPS, total station and levelling for the angle points, the longitudinal profile and the crossings, with the drone map as the base for plan detail; then tower spotting, tower and crossing schedules, and tree and crop enumeration.
+For a line that is already built and energised, the job is different: see drone transmission line inspection .
+## How are the three alternate routes compared?
+Each route is flown with drone photogrammetry, so all three are compared on how the ground looks today rather than on old toposheets. The comparison covers length, angle points, crossings, forest, settlements and right-of-way impact, and ends in a feasibility report that recommends one route on technical and economic grounds.
+Criterion | What is measured for each route | Data used
+Length and angle points | Route length, number of angle points and deviation angles | Drone orthomosaic and terrain model
+Crossings | Rivers and canals, national and state highways, railways, power lines from LT to 765 kV, telecom and optical fibre | Drone map, checked on the ground
+Forest and protected land | Length of the route through forest and other sensitive land | Forest maps and the drone map
+Settlements and obligatory points | Houses, commercial buildings and other structures near the alignment; points the line must pass | Drone map
+Land and right of way | Plot numbers and land use under each tower and within the corridor | Drone map over khasra maps
+Alternate routes and angle points marked on a terrain base before the comparison (illustrative).
+## Why lay drone maps over khasra maps?
+Khasra (revenue) maps give plot boundaries and numbers but are often years out of date. A drone orthomosaic shows what is on each plot today. Overlaid, they show which plots each route and tower would use, and whether that land is residential, commercial, agricultural or forest, before the route is approved and land work starts.
+The khasra maps are georeferenced to the orthomosaic using boundary points that can be identified on both, and the residuals are recorded. Where a revenue map does not fit the ground, the misfit is reported rather than the drone map being stretched to match it. The result is a plot-wise list for each route, which is the starting point for land acquisition and right-of-way work. See how we handle revenue maps in GIS mapping and data processing .
+Khasra maps in GIS, ready to be overlaid with current drone maps of the corridor.
+## How is the right of way assessed?
+The right-of-way (ROW) width is set by the line voltage and the owner's standards. The survey measures what lies inside that corridor for each route: houses, trees, crops, forest and other structures. That shows the ROW impact of each alternative and gives the tree and crop enumeration for the approved route.
+For guidance, a table quoted in a National Green Tribunal document gives a right of way of 35 m for a 220 kV line and 46 m for a 400 kV single-circuit line [1] . Compensation for land used by towers and the corridor follows the Ministry of Power's right-of-way compensation guidelines issued in June 2024 [2] , as applied by each state. The owner's specification and the current regulations govern each line; the survey supplies the measured inputs.
+## What goes into the profile and tower spotting?
+The detailed survey gives ground levels along the centre line, and at the outer conductor offsets where the ground falls across the line, plus every crossing and obstacle. On that longitudinal profile, towers are spotted with a sag template for the conductor and ruling span, and ground clearance at maximum sag is checked.
+- Coordinates (X, Y, Z) of every angle point and reference point from a DGPS control network
+- Longitudinal profiles with tower spotting and optimisation to IS 5613 and IS 802
+- Ground clearance checked against the Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2023, and crossings against the requirements of each crossing's owner
+- Conductor heights of existing lines measured at crossings, by total station or LiDAR , with the time or temperature noted
+- One orthometric height system and benchmark for survey levels, HFL and any rail levels
+Before tower spotting, the design basis (conductor, ruling span, maximum temperature and clearances) is confirmed with the client. The worked method is in our 220/132 kV substation and lines case study .
+Clearances on an overhead line. Sag, ground clearance and vegetation clearance are measured along the span; right-of-way width and horizontal clearance across it.
+## Which lines do you survey?
+Our route survey scope covers new overhead lines from 33 kV up to 765 kV, single and double circuit, as well as LILO (loop-in loop-out) and tap-off lines on existing lines, including lines that supply railway traction. The method is the same at every voltage; the right-of-way width, clearances and tower types change with it.
+Substation sites at the ends of a line are surveyed and designed under our transmission line and substation design service.
+## Which part does the drone do, and which the ground survey?
+The drone maps the corridors quickly and shows current ground conditions for the route comparison and the khasra overlay. Ground instruments do the work that needs the highest accuracy: the control network, angle points, profile levels and crossing clearances. LiDAR is added where vegetation hides the ground or existing wires must be measured.
+Task | Method | Why
+Corridor map and terrain for each route | Drone photogrammetry | Current, scale-true base for the route comparison and the khasra overlay
+Ground under trees, existing conductor heights | Drone LiDAR , where in scope | Laser returns reach ground through gaps in canopy and return from thin wires; photogrammetry reconstructs neither reliably ( LiDAR vs photogrammetry )
+Control, angle points, profile levels, crossings | DGPS, total station and levelling | The accuracy the profile and tower schedule need
+A drone team maps about 100 km of linear corridor a day by photogrammetry, so three alternate routes can be flown early, before detailed survey starts. Flights follow the Drone Rules, 2021, with airspace checked on Digital Sky for every stretch; see drone survey permissions in India .
+## What you receive
+The table lists what a route survey of this kind typically produces. Formats are agreed in the scope so the data loads into your design, GIS and land records systems.
+Deliverable | What it shows | Typical format
+Comparative feasibility report | The three alternate routes compared, with a recommended route | PDF
+Corridor orthomosaic | Current, measurable image of each route corridor | GeoTIFF; KMZ for quick viewing
+Terrain model and contours | Ground surface of each corridor | GeoTIFF; DWG or DXF
+Khasra overlay and plot list | Revenue plots under each tower and within the corridor, with land use | SHP or KML; XLSX
+Route alignment plan | Approved route, angle points and towers on the orthomosaic | DWG; PDF
+Longitudinal profile with tower spotting | Ground levels, crossings, towers and conductor clearance along the route | DWG; PDF
+Tower schedule | Type, extension, span, deviation angle, chainage and ground level of each tower | XLSX; PDF
+Crossing schedule | Each crossing with chainage, crossing angle and clearance | XLSX; PDF
+Tree and crop enumeration | Trees and crops within the right of way, by span | XLSX
+Control and accuracy report | Control network adjustment, angle point coordinates and checkpoint errors (RMSE) | PDF; CSV
+## How a route survey runs
+- You send the line details: the two end points (substations or tap point), voltage and circuit, any route already proposed, and the outputs and formats you need.
+- Desk study: toposheets, satellite imagery, revenue and forest maps; trial alignments for three routes; airspace check on Digital Sky.
+- Drone mapping of the alternatives: each corridor flown wide enough for angle points to move without a second flight, tied to DGPS ground control.
+- Comparison: drone maps laid over khasra maps; crossings, forest, settlements and right of way measured; feasibility report with a recommended route.
+- Detailed survey of the approved route: control network, angle points, profile levels, side-slope levels and crossings by DGPS, total station and levelling.
+- Profile and tower spotting: on the confirmed design basis, then tower and crossing schedules, alignment plan and tree and crop enumeration.
+- Checks and delivery: accuracy at independent checkpoints, levelling loop closures, then delivery in the agreed formats.
+## Project example
+In Uttar Pradesh we are surveying three alternate routes each for new 220 kV and 132 kV lines, comparing them on drone maps over khasra maps, and surveying the approved routes in detail. Read the 220/132 kV substation and lines case study .
+Once the line is in service, we inspect it too: drone transmission line inspection covers energised lines tower by tower, and our guide compares drone inspection with foot patrol .
+## Sources
+- National Green Tribunal, document quoting right-of-way widths and minimum conductor-to-tree clearances by voltage. www.greentribunal.gov.in
+- Power Line, "MoP issues guidelines for compensation for damages under RoW", 21 June 2024. powerline.net.in
+Right-of-way widths and regulations are summarised for guidance; the CEA regulations, the line owner's standards and the contract govern each line.
+Send us the two end points or a KML of the proposed route, the voltage and the outputs you need. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
+## Frequently asked questions
+Q: What does a transmission line route survey include?
+A desk study, three alternate routes mapped by drone and compared in a feasibility report, then a detailed survey of the approved route with angle point coordinates, the longitudinal profile, tower spotting, tower and crossing schedules, and tree and crop enumeration.
+Q: Why survey three alternate routes?
+Comparing three routes on current drone maps shows the differences in length, angle points, crossings, forest, settlements and right-of-way impact before one is chosen. The feasibility report then recommends a route on technical and economic grounds.
+Q: How do drone maps help with land and right of way?
+The drone orthomosaic is laid over khasra (revenue) maps. The khasra gives plot numbers; the drone map shows what is on each plot today. Together they list the plots and land use under each tower and within the corridor for every route.
+Q: Which voltage levels do you survey?
+Our route survey scope covers new overhead lines from 33 kV up to 765 kV, single and double circuit, plus LILO and tap-off lines. Right-of-way width, clearances and tower types change with voltage; the survey method stays the same.
+Q: How fast is a drone route survey?
+One drone team maps about 100 km of linear corridor a day by photogrammetry. The detailed survey of the approved route uses DGPS, total station and levelling for the profile and crossings, and its pace depends on terrain and access.
