@@ -47,9 +47,9 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [About](https://datapkt.com/about.html): company facts (founded 14 September 2020, NHAI empanelment in three zones, DIPP recognition), how a project runs, sectors and clients
 - [Editorial standards](https://datapkt.com/editorial-standards.html): how the guides are written: team byline, outside facts linked to sources, standards named by number and edition, only approved company figures, clients named only where permitted, published and updated dates, no sponsored content, no published prices, and how to report an error
 - [Services](https://datapkt.com/services.html): every service on one page, grouped into survey and mapping, infrastructure (highways, railways and ESPs, transmission design, slope stability), inspection (solar thermography, power), sectors, and tools and guides
-- [Highways and roads](https://datapkt.com/highways-and-roadways.html): NHAI's monthly drone video rule and our empanelment for it; drone and DGPS survey for highway DPRs, progress monitoring, videography and road mapping; 3 lakh+ km of highway data in six years
-- [Railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
-- [Engineering Scale Plans and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
+- [NHAI drone survey for highways and roads](https://datapkt.com/highways-and-roadways.html): NHAI's monthly drone video rule and our empanelment for it; drone and DGPS survey for highway DPRs, progress monitoring, videography and road mapping; 3 lakh+ km of highway data in six years
+- [Railway drone survey in India: railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
+- [Engineering Scale Plans (ESP) for railways and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
 - [Power and solar](https://datapkt.com/energy.html): drone inspection of transmission and distribution lines, substations, solar plants and wind farms; radiometric thermal and LiDAR; ISO 9712 Level 2 thermographer; clients include NTPC and Adani
 - [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
 - [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors, mines and terrain under vegetation; what sets LiDAR survey cost
@@ -68,7 +68,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Manufacturing](https://datapkt.com/manufacturing.html): drone inspection of factories and industrial assets, inventory tracking and site monitoring
 - [Wildlife and forests](https://datapkt.com/wildlife.html): forest mapping, tree counting, vegetation health, wildlife monitoring and fire detection by drone
 - [Archaeology](https://datapkt.com/archaeology.html): aerial survey and mapping, LiDAR and thermal imaging and excavation support for archaeological sites
-- [GIS mapping and data processing](https://datapkt.com/gis-mapping-services.html): in-house GIS team; GIS layers from drone and LiDAR data, khasra and forest map overlays, GIS to CAD, remote GIS processing and offshore seats offered to firms outside India
+- [GIS mapping services in India and data processing](https://datapkt.com/gis-mapping-services.html): in-house GIS team; GIS layers from drone and LiDAR data, khasra and forest map overlays, GIS to CAD, remote GIS processing and offshore seats offered to firms outside India
 - [Case studies](https://datapkt.com/case-studies/): highway monitoring, railway yard and drainage plans, substation and transmission lines, groundwater recharge, slope stability in Assam, solar thermography data QC in Tamil Nadu
 - [Insights and guides](https://datapkt.com/insights/): drone survey accuracy, costs, deliverables, LiDAR, ESPs, solar thermography, inspection guides and landslide surveys
 - [Atom feed of guides and case studies](https://datapkt.com/feed.xml): new and updated insights guides and case studies, newest first
@@ -77,7 +77,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Privacy and cookies](https://datapkt.com/privacy.html): how the website uses enquiry details and analytics cookies
 
 ## Services in depth
-- [Drone survey cost in India](https://datapkt.com/drone-survey-cost.html): sites quoted per acre or hectare, corridors per km; the six factors that decide the price, and what to send for a quote
+- [Drone survey cost per acre in India](https://datapkt.com/drone-survey-cost.html): sites quoted per acre or hectare, corridors per km; the factors that change a quote, three worked scopes (GCPs, field days, deliverables) without prices, and what to send for a quote
 - [Free drone survey calculators](https://datapkt.com/tools/): hub page for the GSD calculator (before the flight) and the checkpoint RMSE calculator (after processing)
 - [Free drone GSD calculator](https://datapkt.com/tools/gsd-calculator.html): ground sample distance, image footprint and the flight height for a target GSD, with camera presets
 - [Free checkpoint RMSE calculator](https://datapkt.com/tools/rmse-calculator.html): paste surveyed and map coordinates or residuals to get RMSE in X, Y and Z, horizontal RMSE (RMSEr), mean error per axis and the largest residual
@@ -88,7 +88,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 
 ## Regional pages
 - [Where we work](https://datapkt.com/where-we-work.html): regions we survey across India from Gurugram, plus remote GIS processing offered to clients outside India (all projects so far in India)
-- [Drone survey company in Delhi NCR](https://datapkt.com/drone-survey-delhi-ncr.html): drone survey, LiDAR and GIS in Delhi, Gurugram, Faridabad, Noida and Manesar; clients include DMRC, DSIIDC, MCG and FMDA
+- [Drone survey company in Delhi NCR and Gurugram](https://datapkt.com/drone-survey-delhi-ncr.html): drone survey, LiDAR and GIS in Delhi, Gurugram, Faridabad, Noida and Manesar; clients include DMRC, DSIIDC, MCG and FMDA
 - [Drone survey in Uttar Pradesh](https://datapkt.com/drone-survey-uttar-pradesh.html): drone survey, transmission line and substation design, and railway and metro mapping in Uttar Pradesh
 - [Drone survey in Maharashtra and Mumbai](https://datapkt.com/drone-survey-maharashtra.html): drone, LiDAR and GIS surveys for railway projects; clients include MRVC, Central Railway and Konkan Railway
 - [Drone survey in Northeast India](https://datapkt.com/drone-survey-northeast-india.html): drone and LiDAR surveys for highway projects; highway drone surveys for NHIDCL in Nagaland and Manipur since October 2020
@@ -100,7 +100,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Drone topographic survey for solar power plants: what developers need before design](https://datapkt.com/insights/solar-plant-topographic-survey.html): DTM, contours, obstructions and existing drainage; DGPS ground control and checkpoints; photogrammetry or LiDAR; catchments and flow paths from the DTM; deliverables in DWG, SHP, GeoTIFF and LAS
 - [LiDAR vs photogrammetry: which drone survey to choose](https://datapkt.com/insights/lidar-vs-photogrammetry.html): accuracy on open ground and under vegetation, cost and deliverables, and which to choose by project type
 - [Drone vs manual solar panel inspection: which finds more, faster?](https://datapkt.com/insights/drone-vs-manual-solar-panel-inspection.html): coverage, speed, what each finds and misses, IEC TS 62446-3 conditions and the drone-first workflow
-- [Highway drone videography for NHAI projects: what the monthly video must show](https://datapkt.com/insights/nhai-highway-drone-videography.html): NHAI's monthly drone video rule, who flies, what each frame must show and Data Lake uploads
+- [NHAI drone videography: what the monthly highway video must show](https://datapkt.com/insights/nhai-highway-drone-videography.html): NHAI's monthly drone video rule, who flies, what each frame must show and Data Lake uploads
 - [Transmission line drone inspection vs foot patrol: what each one catches](https://datapkt.com/insights/transmission-line-drone-inspection.html): drone, foot patrol or helicopter; thermal hotspot severity and tree clearance by voltage
 - [Railway drone inspection: track, OHE, bridges and yards](https://datapkt.com/insights/railway-drone-inspection.html): OHE thermal checks, track surroundings, bridges under RDSO BS-129, yards and ESPs
 - [Railway final location survey (FLS) by drone and LiDAR: what it covers](https://datapkt.com/insights/railway-final-location-survey.html): where the FLS sits after reconnaissance and PETS, the Engineering Code plans, sections and scales, and how drone and LiDAR survey with DGPS control fit
@@ -111,8 +111,8 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [How to choose a drone survey company in India: a 10-point checklist](https://datapkt.com/insights/how-to-choose-a-drone-survey-company.html): certified pilots, accuracy reports, sample deliverables, references and data ownership
 - [Drone survey deliverables explained: orthomosaic, DSM, DTM, contours and point clouds](https://datapkt.com/insights/drone-survey-deliverables-explained.html): what each deliverable is for and its file formats (GeoTIFF, LAS, DWG, SHP, KMZ)
 - [Drone survey and geomatics glossary](https://datapkt.com/insights/drone-survey-glossary.html): plain-English definitions of GSD, GCP, RTK, DTM vs DSM, RMSE, LAS files, IEC TS 62446-3, PLS-CADD, ESP, OHE and seismic refraction
-- [Drone survey for highway DPRs: what consultants need (IRC:SP:19)](https://datapkt.com/insights/drone-survey-for-highway-dpr.html): strip plan, contours, cross-sections and benchmarks; what a drone does well and what still needs ground survey
-- [Landslide survey in India: methods, standards and what it costs](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
+- [Drone survey for highway DPR: what consultants need (IRC:SP:19)](https://datapkt.com/insights/drone-survey-for-highway-dpr.html): strip plan, contours, cross-sections and benchmarks; what a drone does well and what still needs ground survey
+- [Landslide survey in India by drone: methods, standards and cost factors](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
 - [Point cloud classification explained: LAS classes, ground filtering and QC](https://datapkt.com/insights/point-cloud-classification.html): ASPRS LAS 1.4 class codes, ground filtering methods and failure modes, QC checks, deliverables and what to specify when outsourcing
 
 ## Products
@@ -206,6 +206,7 @@ We agree the area, accuracy, coordinate system and deliverables; plan flights, g
 # We Automate with Drones
 Flying for you. A detailed bird's eye view of your assets.
 Get In Touch
+In short: DATA PKT Infra & Geomatics is a drone survey company in India, founded on 14 September 2020 and based at 434, 4th Floor, JMD Megapolis, Sohna Road, Sector 48, Gurugram ( drone survey company in Delhi NCR and Gurugram ). It is DIPP-recognised, empanelled with NHAI in three zones and has 20+ drone pilots. It has captured 3 lakh+ km of highway data in six years for authorities and private contractors, including 70,000+ km in FY 2026-27, and has submitted 60+ railway ESPs, yard plans and drainage plans. Main services: NHAI drone survey , railway drone survey , Engineering Scale Plans for railways , GIS mapping services in India and landslide and slope stability investigation . Quotes are scoped per site: see what decides drone survey cost per acre .
 ## Why DATAPKT?
 In a short span of time, DATA PKT Infra & Geomatics, a DIPP-recognized start-up, has captured 3 lakh+ km of highway data in six years for authorities and private contractors across India. We employ cutting-edge high-end technology like artificial intelligence, machine learning, and computer vision, which aids in the creation of business insights and the subsequent making of crucial business decisions. Only the work ethic of our team, who are committed to constant innovation and going above and beyond for our clients, could have made this all possible.
 Data Acquisition
@@ -283,8 +284,8 @@ PH : +91 8448559100
 CONSULT@DATAPKT.COM
 
 === https://datapkt.com/highways-and-roadways.html ===
-# Drone Survey for Highways and Roads
-Drones record the condition of a road network at every stage of construction. Aerial surveys also cut down the number of site visits needed to record conditions and issues.
+# NHAI Drone Survey for Highways and Roads
+An NHAI drone survey records a national highway project from the air at every stage, from DPR survey through construction to operation and maintenance. Aerial surveys also cut down the number of site visits needed to record conditions and issues.
 DATA PKT covers highway projects with drone, DGPS and LiDAR survey, from DPR survey through monthly construction monitoring to operation and maintenance.
 In short: NHAI has made monthly drone video recording mandatory for national highway projects through construction, operation and maintenance, with comparative videos of the current and previous month uploaded to its Data Lake portal ( report ). DATA PKT is empanelled with NHAI in three zones for this monthly drone survey work and prepares the video project reports.
 Pre-Construction
@@ -340,7 +341,7 @@ After construction we survey the corridor to count and map existing trees and id
 The report lists tree counts and proposed plantation sites, supporting compensatory plantation and environmental compliance.
 ## Deliverables
 ## Detailed Project Reporting (DPR)
-Survey, site inspection, earthwork measurement and route comparison in one package: the base data a highway DPR needs. See our guide to drone surveys for highway DPRs .
+Survey, site inspection, earthwork measurement and route comparison in one package: the base data a highway DPR needs. See our guide to drone survey for highway DPR work.
 ## DTM
 A bare-earth terrain model, with buildings and vegetation removed, generated from drone imagery or LiDAR and tied to ground control. It is the base for road levels, earthwork and drainage design.
 ## Contour Mapping
@@ -370,6 +371,26 @@ Our GIS team processes survey data in-house, so deliverables arrive on schedule.
 Every survey is tied to DGPS ground control points.
 ## Clientele
 Clients include National Highways Authority of India (NHAI), AIDPL, Apco Infratech, Border Roads Organisation (BRO), Ceigall India, Gawar Construction, Hillways Construction Company, MIC Mahamarg Infra Consultants, NHIDCL, PNC Infratech, RCL and Skylark.
+## NHAI drone survey: what contractors and consultants ask
+### What is an NHAI drone survey?
+An NHAI drone survey is a drone record of a national highway project's condition and progress. Under NHAI Policy Circular 18.69 of June 2021, every project is video-recorded by drone each month during development, construction and operation and maintenance, and the current and previous month's videos are uploaded side by side to NHAI's Data Lake portal.
+### Who carries out the monthly NHAI drone survey?
+During construction the contractor or concessionaire records it, in the presence of the Team Leader of the Independent Engineer, Authority Engineer or Supervision Consultant. NHAI's project directors arrange it before construction, at completion and on highways NHAI maintains. Contractors may engage any agency whose specifications and methodology match NHAI's. Our guide to NHAI drone videography sets out the rules.
+### What does DATA PKT deliver on an NHAI drone survey?
+DATA PKT is empanelled with NHAI in three zones for monthly drone survey work. For each stretch we deliver the monthly comparative drone video with chainage and date on screen and a video project report with completion figures and site observations. Where measurement is needed we add a DGPS-controlled orthomosaic, terrain model and CAD drawings.
+### How much highway can one drone team cover in a day?
+About 35 km of survey imagery or about 50 km of videography per team in a day, in good weather on open corridors. Airspace permissions near airports, weather and the length of each flight block change the daily figure. DATA PKT has 20+ drone pilots and has captured 3 lakh+ km of highway data in six years.
+### Highway drone survey deliverables and formats
+Deliverable | What it is for | Format
+Monthly comparative drone video | NHAI's monthly record, with this month and last month side by side, chainage and date on screen | Video files in the format the Data Lake drone video module asks for
+Video project report (VPR) | Completion figures for each activity, site observations, new encroachments and buildings | Agreed per project
+Orthomosaic | A true-scale map of the corridor to measure from and overlay on design drawings | GeoTIFF; KMZ for quick viewing
+DTM, DSM and contours | Ground and surface levels for road levels, earthwork and drainage design | GeoTIFF; contours in DWG, DXF or SHP
+Topographic survey and strip plan | Existing road, features and levels for the DPR | DWG and PDF
+Longitudinal and cross-sections | Earthwork and formation design along the alignment | DWG and PDF
+LiDAR point cloud | Ground under trees and in hilly stretches, where LiDAR is flown | LAS, LAZ
+GIS layers | Land use, encroachments and roadside assets with attributes | SHP, KML
+Scoping a DPR survey? Read drone survey for highway DPR requirements under IRC:SP:19, or see what decides drone survey cost per km and per acre .
 Send us the highway chainage or a KML of the stretch, and what you need: DPR survey, monthly drone video or construction monitoring. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -387,8 +408,8 @@ Q: Does DATA PKT work with NHAI?
 Yes. DATA PKT is empanelled with NHAI in three zones for monthly drone survey work.
 
 === https://datapkt.com/railways-and-metro.html ===
-# Drone Survey for Railways and Metro
-In short: we carry out drone and DGPS surveys for railway and metro projects: pre-construction and DPR surveys, Engineering Scale Plans of yards, construction progress monitoring, and inspection of track, bridges and structures. Data is tied to ground control and delivered as orthophotos, elevation models, 3D models, CAD drawings and thermal data (see our railway drone inspection guide ).
+# Railway Drone Survey in India: Railways and Metro
+In short: DATA PKT carries out railway drone surveys in India, with drone and DGPS surveys for railway and metro projects: pre-construction and DPR surveys, Engineering Scale Plans of yards, construction progress monitoring, and inspection of track, bridges and structures. Data is tied to ground control and delivered as orthophotos, elevation models, 3D models, CAD drawings and thermal data (see our railway drone inspection guide ).
 Railway agencies use DATA PKT for project planning, construction monitoring and infrastructure assessment. Our survey drones with high-resolution sensors deliver centimetre-level accuracy, and our GIS specialists and pilots work to meet or beat deadlines. Deliverables include orthophotos, elevation and terrain models, 3D models and thermal data.
 Our complete Aerial Inspection service checks railway tracks, infrastructure, assets, bridges, and more. Regular aerial inspections help transportation companies monitor their most precious assets and prevent calamities. Our skilled pilots can quickly collect airborne data without disrupting traffic on crowded railroad tracks while adhering to rigorous railway safety standards.
 Planning
@@ -431,7 +452,7 @@ We survey the land on both sides of the track to identify vacant railway land, b
 - Reports show land parcels, boundaries and encroachments for land management.
 ## Engineering scale Planning
 An engineering scale plan in railways is a detailed, technical drawing that illustrates the design and layout of railway infrastructure. This includes tracks, signals, stations, bridges, tunnels, and other related components. The purpose of such a plan is to provide a precise, scaled representation of how the railway system will be constructed and operated.
-Drone survey tied to DGPS control is how we prepare ESPs. See our ESP and DPR survey page and railway yard and drainage plan case study .
+Drone survey tied to DGPS control is how we prepare ESPs. See our Engineering Scale Plans for railways and railway yard and drainage plan case study .
 ### Surveying and Mapping
 We survey long stretches of line with photogrammetry or LiDAR, tied to DGPS ground control, to build the maps and 3D terrain models needed to plan new routes or upgrade existing ones.
 ### Enhanced Accuracy
@@ -498,7 +519,12 @@ drone pilots across India
 - Drone flights planned in short windows, so staff spend less time on the line
 - Orthomosaic and terrain model, then a CAD yard plan or Engineering Scale Plan
 - Critical details checked on the ground before the drawing is submitted
-Read the railway yard and drainage plans case study , or see our ESP & DPR surveys . For new lines and doublings, see what a railway final location survey must deliver.
+Read the railway yard and drainage plans case study , or see our Engineering Scale Plans for railways . For new lines and doublings, see what a railway final location survey must deliver.
+### What does a railway drone survey in India deliver?
+A railway drone survey delivers the drawings and data a railway works from: Engineering Scale Plans and yard plans, drainage plans, longitudinal and cross-sections, an orthomosaic, terrain and surface models with contours, LiDAR point clouds where flown, and GIS layers of railway land and assets, in DWG, PDF, GeoTIFF, LAS and SHP formats as listed in the deliverables table.
+### When does a railway project need a final location survey?
+A final location survey (FLS) is needed for a new line, doubling, multi-tracking, gauge conversion or yard remodelling once the traffic study shows the project is viable. It fixes the alignment and produces the plans, sections and estimate the project is sanctioned on. A drone or LiDAR survey on DGPS control supplies most of its topography.
+Planning a budget? See what decides drone survey cost per km and per acre , including a worked railway yard ESP scope.
 Send us the section, station or yard and the drawings you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -514,15 +540,15 @@ Q: Can metro corridors be surveyed in dense cities?
 Yes, subject to flight permissions. In crowded urban areas the drone survey is planned around permitted zones and timings and is combined with ground survey where flying is restricted.
 
 === https://datapkt.com/engineering-scale-planning.html ===
-# Engineering Scale Plans (ESP) and DPR Surveys
-In short: an Engineering Scale Plan (ESP) is a scaled drawing of a railway yard or section. We prepare ESPs, and the survey data behind railway and highway DPRs, from drone survey tied to DGPS ground control, delivered in DWG, SHP, GeoTIFF and LAS formats (see what an ESP shows and drone survey for highway DPRs ).
+# Engineering Scale Plans (ESP) for Railways and DPR Surveys
+In short: an Engineering Scale Plan (ESP) for railways is a scaled drawing of a station yard or section. We prepare ESPs, and the survey data behind railway and highway DPRs, from drone survey tied to DGPS ground control, delivered in DWG, SHP, GeoTIFF and LAS formats (see what an ESP shows and drone survey for highway DPR ).
 Drone surveys are now widely used in railway engineering for planning, monitoring and maintenance. Here is how our drone data supports engineering scale planning on railways:
 Surveying and Mapping
-Our drones carry high-resolution cameras and LiDAR sensors to survey long stretches of railway line quickly and accurately. The data produces detailed maps and 3D terrain models for planning new routes or upgrading existing ones.
+Our drones carry high-resolution cameras and LiDAR sensors to survey long stretches of railway line quickly and accurately. The data produces detailed maps and 3D terrain models for planning new routes (see the railway final location survey ) or upgrading existing ones.
 Inspection and Maintenance
 Our drones inspect hard-to-reach structures such as bridges, tunnels and elevated tracks without costly, slow manual access. High-resolution and thermal imagery can show structural defects, track alignment problems and vegetation encroachment.
 Monitoring Construction Progress
-Drone surveys reduce the time staff spend in hazardous locations. We can also survey areas hit by landslides or floods to provide data for risk assessment and mitigation.
+Drone surveys reduce the time staff spend in hazardous locations. We can also survey areas hit by landslides or floods to provide data for risk assessment and mitigation (see landslide survey by drone in India ).
 Asset Management
 Accurate, current drone data helps railways manage track, stations and other assets, supporting planned maintenance and reducing service disruptions.
 Environmental Assessment
@@ -534,10 +560,10 @@ Drone surveys take less time and cost less than traditional survey and inspectio
 Precision and Accuracy
 Drone data tied to DGPS ground control points gives the accuracy that engineering design and approvals depend on.
 Data Integration and Analysis
-Our drone data is delivered in GeoTIFF, LAS, DWG and SHP formats for analysis, planning and visualisation in Geographic Information Systems (GIS) and Building Information Modelling (BIM).
+Our drone data is delivered in GeoTIFF, LAS, DWG and SHP formats for analysis, planning and visualisation in Geographic Information Systems (GIS) and Building Information Modelling (BIM). See our GIS mapping services in India .
 Our drone data gives railway engineering scale planning accurate, detailed and current information, improving the efficiency, safety and cost of railway works.
-## What an Engineering Scale Plan shows
-An Engineering Scale Plan (ESP) is the railway's master drawing of a station yard or section, drawn to scale with every feature in its true position. Engineering, signalling, traction and operating departments all work from it, and it is the base on which yard remodelling, new lines and other works are planned, checked and approved. An ESP prepared from a drone survey typically shows:
+## What does an Engineering Scale Plan for railways show?
+An Engineering Scale Plan (ESP) is the railway's master drawing of a station yard or section, drawn to scale with every feature in its true position. Engineering, signalling, traction and operating departments work from it when yard remodelling, new lines and other works are planned and approved. An ESP prepared from a drone survey shows:
 - Track: running lines, loops and sidings, track centres, and the kilometrage along the section
 - Points and crossings: every turnout with its position and direction
 - Platforms and passenger structures: platform lengths and edges, foot-over-bridges, ramps, shelters and station buildings
@@ -556,7 +582,7 @@ Cargo terminals and sidings | Site topography, approach alignment and connection
 ROB, RUB and level-crossing works | Road and rail levels, approaches, utilities and nearby structures
 Yard drainage plans | Ground levels and slopes, existing drains and outfalls, and the disposal point
 Land plans and encroachments | The railway boundary laid over the orthomosaic, showing what stands on railway land
-## How we prepare an ESP
+## How is an Engineering Scale Plan prepared from a drone survey?
 We fix the scope with the railway, clear the flights, set DGPS ground control tied to the railway's reference benchmarks, fly the yard and process the images into an orthomosaic and terrain model. Ground survey adds rail levels and details the drone cannot see; the plan is drafted in CAD, verified on site with railway staff, corrected and submitted.
 - Scope and permissions: the yard limits, the chainage and the drawing standard are fixed with the railway, and flights are cleared with the station and the airspace authority.
 - DGPS control: ground control points and checkpoints are set around the yard and tied to the railway's reference benchmarks.
@@ -590,7 +616,7 @@ Drones capture the yard from the air, so the survey team spends far less time on
 - A complete record: the orthomosaic and terrain model stay on file, so later questions can be answered without returning to site.
 Accuracy comes from the DGPS ground control and is proved on independent checkpoints. Read more in how accurate a drone survey is and what an Engineering Scale Plan is .
 ## Our railway ESP work
-Across two railway divisions we have submitted 60+ yard plans (ESPs) and drainage plans, and drainage design for 32 more yards is in progress. Read the case study .
+Across two railway divisions we have submitted 60+ yard plans (ESPs) and drainage plans, and drainage design for 32 more yards is in progress. Read the case study , see our wider railway drone survey work, or see a worked railway yard ESP scope in what decides drone survey cost .
 ## Our Features
 ### 3 lakh+ km of highway data
 More than 3 lakh km of highway data captured in six years for highway authorities and private contractors.
@@ -2010,25 +2036,35 @@ A Digital Elevation Model (DEM) represents the elevation of the ground surface, 
 === https://datapkt.com/drone-survey-cost.html ===
 Home / Drone survey cost
 Pricing guide
-# What does a drone survey cost in India?
-Six things decide the price of a drone survey. Here is how each one moves it, why per-acre rates mislead, and what to send for an accurate quote in one reply.
+# Drone survey cost per acre in India: what sets the quote
+Drone survey cost per acre in India is set by the scope, not a rate card. Here is what moves a quote, three worked scopes, why per-acre rates mislead, and what to send for an accurate quote in one reply.
 Short answer: area sites such as land parcels, mines and solar plants are quoted per acre or hectare; highways, railways, canals and power lines are quoted per km. Within either, the price is set by the accuracy you need, the ground control, the terrain, the deliverables and the location. Send the site and outputs for an exact quote.
-## The six things that decide the price
+## What changes a drone survey quote?
+Eight things change a drone survey quote: the area or length, the accuracy and GSD, the ground control, the terrain, any ground survey added, the deliverables, the location and airspace permissions, and whether the survey is one-off or repeated. Per acre or per km is only the unit of the quote; these factors set the figure.
 Factor | What raises the cost | What lowers it
 Area or length | Small, scattered sites (fixed mobilisation is spread over little area) | Large blocks and long corridors flown in one visit
 Accuracy and GSD | Tighter accuracy needs lower flights, more photos and more processing | Planning-level accuracy at a larger GSD
 Ground control | Many GCPs and checkpoints measured with DGPS | RTK or PPK drones, which need fewer GCPs
 Terrain | Dense vegetation ( LiDAR or ground survey needed), steep hills, water | Open, accessible ground
 Deliverables | CAD drawings, ESPs, cross-sections, classified point clouds, reports | Orthomosaic and elevation model only
+Ground survey added | Benchmark levelling, structure details and ground under dense trees measured with DGPS or total station | Open ground the drone sees completely
 Location and permissions | Remote sites, yellow or red airspace zones needing permission | Green-zone sites near our teams
+Frequency | A one-off survey that carries all the planning work | Monthly repeats on the same flight plan, as on an NHAI drone survey
 Ground control points tie the map to real coordinates. Their number is one of the biggest cost drivers.
+## Three worked scope examples
+These three typical scopes show how ground control, field days and deliverables change between jobs, which is what really moves drone survey cost per acre or per km. Field days use our typical per-team rates of about 35 km of corridor survey imagery or about 5 sq km of area survey a day. They are illustrations, not quotes.
+Scope | Ground control (planning basis) | Field days (typical) | Deliverables and formats
+20 km highway DPR strip (right of way plus allowance) | DGPS control pillars about every 500 m to 2 km, as IRC:SP:19 asks: roughly 11 to 41 points over 20 km. Photo GCPs offset along the strip, a pair at each end, and separate checkpoints. | Under one day of flying at about 35 km a day per team. Control, benchmark levelling and structure details add ground days set by the scope. | Orthomosaic (GeoTIFF), DTM and contours, strip plan and cross-sections (DWG, PDF), benchmark register and accuracy report. See drone survey for highway DPR .
+200-acre solar site topographic survey (about 0.8 sq km) | At least 5 GCPs, usually 5 to 10, spread evenly with one near the centre, plus independent checkpoints. | Well under one day of flying at about 5 sq km a day per team, after DGPS control is set. | Orthomosaic and DTM/DSM (GeoTIFF), contours (DWG, DXF or SHP), topographic drawing (DWG, PDF), accuracy report. See solar plant topographic survey .
+Railway yard Engineering Scale Plan | GCPs and checkpoints at safe spots around the yard, tied to the railway's reference benchmarks; at least 5 by the same guidance. | The yard is flown in hours: a yard of up to about 5 sq km is within one team-day. Rail levels, platform heights and site verification with railway staff add ground days. | ESP or yard plan (DWG, PDF), orthomosaic (GeoTIFF), terrain model and contours, drainage plan and sections if in scope (DWG, PDF), GIS layers (SHP, KML). See Engineering Scale Plans for railways .
+Field days are typical flying figures for one team in good weather on open ground. Airspace permissions, weather, travel, ground survey, processing and drafting are separate and set per scope. Ground control figures follow IRC:SP:19-2001 (clauses 8.2.2 and 8.2.3) for road control and Pix4D's GCP guidance and its corridor GCP guidance for photo control; the final numbers are fixed in each scope. For railway corridors, see our railway drone survey work.
 ## Why per-acre rates mislead
 A per-acre figure hides what is being delivered. One firm's rate may cover only a processed map; another's includes DGPS control, an accuracy report and CAD drawings. Compare quotes on the same GSD, the same number of control points and checkpoints, and the same list of files.
 Corridors also behave differently from blocks: a 20 km highway is priced by length and width, not by acres. On a solar plant, for example, a topographic survey and a solar plant drone thermography inspection are different jobs with different outputs.
 ## Drone survey or ground survey?
 For medium and large sites, a drone survey is usually faster and cheaper than a full ground survey, and it captures everything, not just the points a surveyor chose to measure. Ground survey still wins on very small plots and under dense tree cover, and the two are often combined. See drone survey vs DGPS and total station .
 ## Get an accurate quote in one reply
-Send us these and we can quote without a site visit in most cases:
+Send us these and we can quote without a site visit in most cases. We are a drone survey company in Delhi NCR and Gurugram working across India.
 - A KML, KMZ or map of the site or corridor (or start and end chainages)
 - The accuracy you need, or what the survey is for (planning, DPR, design, progress)
 - The coordinate system and height datum, if fixed
@@ -2047,6 +2083,8 @@ Q: What drives drone survey cost for land surveying?
 Four things: the size and shape of the land, the accuracy needed (which sets the flying height and the number of ground control points), whether trees or buildings hide the ground, and the outputs, from a simple map to a surveyed CAD drawing with boundaries and levels.
 Q: Is a drone survey cheaper than a conventional survey?
 For medium and large areas and long corridors, usually yes, because a drone captures the whole site in a short time with a small team. On very small plots, or under dense trees, a ground survey can be cheaper or necessary.
+Q: How many ground control points does a drone survey need?
+It depends on the site and the accuracy needed. For a compact site, photogrammetry software guidance is a minimum of 5 GCPs, usually 5 to 10 spread evenly, plus separate checkpoints to prove accuracy. Long corridors need control along their length: IRC:SP:19 asks for control pillars about every 500 m to 2 km on road projects.
 Q: Why do two quotes for the same site differ so much?
 Mostly because they are not for the same work. Check the GSD, the number of ground control points and checkpoints, whether an accuracy report is included, and exactly which drawings and files will be delivered.
 Q: Does a monthly survey cost the same every month?
@@ -2057,8 +2095,8 @@ A KML or map of the site or corridor, the accuracy needed, the coordinate system
 === https://datapkt.com/gis-mapping-services.html ===
 Home / Services / GIS mapping and data processing
 Service · GIS
-# Drone, LiDAR and GIS data processing for survey and engineering firms
-DATA PKT's in-house GIS team in Gurugram turns drone imagery, LiDAR point clouds and survey data into classified point clouds, terrain models, GIS layers and CAD-ready drawings for projects across India, and offers remote processing to firms outside India.
+# GIS mapping services in India: drone, LiDAR and GIS data processing
+DATA PKT provides GIS mapping services in India from its in-house GIS team in Gurugram, which turns drone imagery, LiDAR point clouds and survey data into classified point clouds, terrain models, GIS layers and CAD-ready drawings for projects across India, and offers remote processing to firms outside India.
 In short: we are a GIS mapping company in Gurugram with an in-house team working in ArcGIS, QGIS and AutoCAD. We build GIS layers from our own drone and LiDAR surveys or from your data, overlay them on revenue and forest maps, and deliver files your engineers can use directly. For firms outside India we offer remote GIS data processing and dedicated offshore seats.
 ## Drone and LiDAR data processing
 Survey and engineering firms that capture their own drone or LiDAR data can hand the processing to us and get back outputs their drafting and design teams can use. The same team processes the data from our own surveys: we have 20+ pilots and have captured 3 lakh+ km of highway data in six years.
@@ -2079,13 +2117,22 @@ You hand over the raw images or point clouds, the ground control and checkpoint 
 - Data handover: you share the raw images or point clouds, the ground control and checkpoint coordinates, the coordinate system and height datum, and the outputs and formats you need. When we fly the site ourselves, our surveyors measure the ground control with DGPS.
 - Processing and QC: we process the data and check the results against the ground control and independent checkpoints, along with the QC rules agreed at the start.
 - Delivery: you receive the files in the agreed formats, with the checkpoint results, ready for your drafting, design or GIS team.
-## GIS services for projects in India
+## What do GIS mapping services in India include?
+GIS mapping services in India cover turning drone, LiDAR and survey data into map layers engineers and land teams can use: orthomosaics and terrain models in GIS, drone maps over khasra (revenue) maps, forest diversion maps, corridor and asset layers, land use and land cover, and conversion of GIS data to CAD drawings, in your coordinate system.
 - GIS layers from drone and LiDAR surveys: orthomosaics, elevation models and contours brought into GIS with roads, structures, utilities, drainage and land use mapped as layers
 - Drone maps on khasra (revenue) maps: current ground conditions laid over plot boundaries, so land acquisition and right-of-way planning start from facts
 - Forest diversion and approval maps: KML, KMZ and shapefiles of the project boundary and affected land, prepared for forest and other clearances
 - Corridor and asset mapping for highways, railways, transmission lines, canals and pipelines
 - Land-use and land-cover mapping for planning and environmental studies
 - GIS to CAD: survey and GIS data converted into DWG and DXF drawings for design teams
+Deliverable | Used for | Format
+Orthomosaic | Base map, feature extraction and overlays | GeoTIFF; KML/KMZ for quick viewing
+DTM, DSM and contours | Levels, drainage and earthwork | GeoTIFF; contours in DWG, DXF or SHP
+Classified point cloud | Ground, vegetation, buildings and water separated to ASPRS LAS classes | LAS, LAZ
+GIS layers with attributes | Roads, structures, utilities, drainage, land use and assets to your schema | SHP, geodatabase, GeoPackage
+Drone map on khasra map | Land acquisition and right-of-way planning | SHP, KML
+Forest diversion and approval maps | Project boundary and affected land for clearances | KML, KMZ, SHP
+CAD drawings from GIS data | Design and drafting teams | DWG, DXF
 Khasra maps in GIS, ready to be overlaid with current drone maps.
 ## Remote GIS data processing for firms outside India
 We offer remote processing to engineering, survey and GIS firms outside India: they send us their data and we return finished GIS and CAD outputs. All our projects so far have been in India. This is data processing only; we do not do field survey outside India.
@@ -2095,7 +2142,7 @@ We offer remote processing to engineering, survey and GIS firms outside India: t
 - Map production, attribute work and data clean-up to your QC rules
 - Dedicated offshore seats: a team in India that works only on your projects, full time or part time, under your procedures and confidentiality terms
 ## Related services
-GIS work often starts with our drone photogrammetry or LiDAR surveys ; see also transmission line route surveys on khasra maps and drone survey deliverables explained .
+GIS work often starts with our drone photogrammetry or LiDAR surveys ; see also transmission line route surveys on khasra maps and drone survey deliverables explained . Our office is in Gurugram (see drone survey company in Delhi NCR and Gurugram ), and as a drone survey company in India we also fly the surveys our GIS team processes.
 Send us the site KML or chainage and the outputs you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -2165,7 +2212,7 @@ Toe erosion and scour beside rivers | Toe walls, gabions, river-training measure
 ## Standards and practice
 DGPS control tied to Survey of India or CORS; LiDAR accuracy reported against independent check points (ASPRS); discontinuity surveys to IS 11315; point-load testing to IS 8764; RMR to IS 13365; seismic zones and coefficients to IS 1893; roadside work-zone safety to IRC:SP:55; drone operations under the Drone Rules, 2021 with Digital Sky permissions.
 ## Where this matters
-Hill roads and railways in Assam, Arunachal Pradesh, Meghalaya, Nagaland, Manipur, Mizoram and Sikkim, the Himalayan states, the Western Ghats and the Nilgiris; tunnel portals and cuttings; hydropower, transmission and pipeline corridors through hills. See our work in Northeast India .
+Hill roads and railways in Assam, Arunachal Pradesh, Meghalaya, Nagaland, Manipur, Mizoram and Sikkim, the Himalayan states, the Western Ghats and the Nilgiris; tunnel portals and cuttings; hydropower, transmission and pipeline corridors through hills. See our work in Northeast India , and our guide to landslide survey by drone in India : methods, IS codes, deliverables and cost factors.
 ## Case study
 For a private client we investigated the road-side slopes of a ~66 km corridor in Assam : drone LiDAR of the full length, 66 seismic refraction profiles, detailed geological mapping at 7 locations, and a stability report with stretch-wise hazard ranking and protection design inputs. Read the full case study .
 Send us the site KML or chainage and the outputs you need. We reply with a scope and quote.
@@ -2269,7 +2316,7 @@ Highway data captured in six years
 20+ drone pilots
 About 35 km a day of imagery per team
 Delhi NCR
-## Drone survey company in Delhi NCR
+## Drone survey company in Delhi NCR and Gurugram
 Our office and survey teams are in Sector 48, Gurugram, so sites across Delhi, Gurugram, Faridabad, Noida and Manesar are close to home.
 Uttar Pradesh
 ## Drone survey in Uttar Pradesh
@@ -2301,8 +2348,8 @@ All our projects so far have been in India. Our GIS team can process survey data
 === https://datapkt.com/drone-survey-delhi-ncr.html ===
 Home / Where we work / Delhi NCR
 Where we work
-# Drone survey company in Delhi NCR
-Our office and survey teams are in Sector 48, Gurugram, so sites across Delhi, Gurugram, Faridabad, Noida and Manesar are close to home.
+# Drone survey company in Delhi NCR and Gurugram
+Our office and survey teams are at JMD Megapolis, Sohna Road, Sector 48, Gurugram, so sites across Delhi, Gurugram, Faridabad, Noida and Manesar are close to home.
 In short: DATA PKT is a drone survey company based in Sector 48, Gurugram, working across Delhi, Gurugram, Faridabad, Noida and Manesar. We carry out DGPS-controlled drone surveys, LiDAR, GIS mapping and corridor surveys for metro, railway, highway and municipal projects, and plan Digital Sky airspace permissions before every flight.
 Since 2020
 Drone survey and GIS work across India from Gurugram
@@ -2314,6 +2361,11 @@ Highway data captured in six years
 About 35 km a day of imagery per team
 ## Clients in Delhi NCR
 Our clients here include Delhi Metro Rail Corporation (DMRC), Delhi State Industrial and Infrastructure Development Corporation (DSIIDC), Municipal Corporation of Gurugram (MCG), Municipal Corporation Manesar and Faridabad Metropolitan Development Authority (FMDA). See the full client list .
+## Which drone survey company is based in Gurugram?
+DATA PKT Infra & Geomatics is a drone survey company based in Gurugram, at 434, 4th Floor, JMD Megapolis, Sohna Road, Sector 48, Gurugram 122018 (+91 8448559100, consult@datapkt.com). Our survey teams and in-house GIS team work from this office, and our Gurugram-area clients include the Municipal Corporation of Gurugram and Municipal Corporation Manesar.
+### What should you plan for on a drone survey in Gurugram?
+Check airspace first: sites in Gurugram close to Indira Gandhi International Airport can fall in a yellow zone that needs air traffic control permission, so every site is checked on the Digital Sky map before the flight date. Plan around the monsoon and winter fog; Stage III air quality curbs still allow railway, metro and highway projects to continue.
+Large corridor projects around Gurugram include the Delhi–Faridabad–Sohna section of the Delhi–Mumbai Expressway and the 19 km Haryana section of the Dwarka Expressway (sources below). From the same office we provide GIS mapping services in India and work across the country as a drone survey company in India .
 ## What we survey in Delhi NCR
 - Metro and railway corridors: base surveys, progress monitoring and corridor mapping
 - Industrial estates and municipal areas: base maps, property and utility mapping
@@ -2322,7 +2374,7 @@ Our clients here include Delhi Metro Rail Corporation (DMRC), Delhi State Indust
 Railway yards and industrial estates are mapped in one short flight window.
 ## Working in Delhi NCR
 Much of Delhi falls in yellow or red zones on the Digital Sky airspace map, around the airport and central government areas. We check every site on the map and plan permissions before the flight date.
-Every survey is tied to DGPS ground control and checked against independent checkpoints, and delivered as drawings, GIS layers and reports in your coordinate system. Read what each deliverable is and what decides the cost .
+Every survey is tied to DGPS ground control and checked against independent checkpoints, and delivered as drawings, GIS layers and reports in your coordinate system. Read what each deliverable is and what decides drone survey cost per acre .
 ## Survey work we do in Delhi NCR
 Metro, railway and municipal work. Metro and railway corridors get base surveys, progress monitoring and corridor mapping ; industrial estates and municipal areas get base maps and property and utility maps .
 Water and recharge lines. In Mahendragarh district, part of the Haryana sub-region of NCR ( NCR Planning Board ), we are surveying and designing a groundwater recharge system with two canal-fed lines of about 45 km and 15 km. The corridors are mapped with drones and DGPS and laid over khasra (revenue) maps ( Mahendragarh case study ).
@@ -2333,10 +2385,10 @@ Airspace. Under the Drone Rules, 2021, the ground up from 5 to 8 km of an operat
 Monsoon and fog. On India Meteorological Department normals the monsoon reaches New Delhi around 27 June and withdraws around 25 September ( IMD ). A study in IMD’s journal MAUSAM describes IGI airport as highly susceptible to dense fog in winter, focusing on December and January ( MAUSAM ).
 Air quality curbs. Under Stage III of the Commission for Air Quality Management’s (CAQM) Graded Response Action Plan, dust-generating construction such as earthwork and piling is restricted across NCR, though railway, metro and highway projects may continue ( PIB, 2024 ).
 Common projects. The 1,380 km Delhi–Mumbai Expressway begins with its Delhi–Faridabad–Sohna section ( PIB ); the 19 km Haryana section of the Dwarka Expressway opened in 2024 ( PM India ); and the 82 km Delhi–Ghaziabad–Meerut Namo Bharat corridor has been fully operational since February 2026 ( NCRTC ).
-Project type | What to plan for | Typical deliverables
-Metro or rail corridor | Yellow or red zone stretches, restricted access | Orthomosaic, DTM, base survey drawings, progress records
-Expressway or highway | Long corridors, monthly cycles, winter fog | Orthomosaics, comparative monthly video, DPR drawings
-Canal or recharge line | Land along each kilometre, crossings, gravity levels | Orthomosaic on khasra maps, terrain model, sections
+Project type | What to plan for | Typical deliverables and formats
+Metro or rail corridor | Yellow or red zone stretches, restricted access | Orthomosaic and DTM (GeoTIFF), base survey drawings (DWG, PDF), progress records
+Expressway or highway | Long corridors, monthly cycles, winter fog | Orthomosaics (GeoTIFF), comparative monthly video, DPR drawings (DWG, PDF)
+Canal or recharge line | Land along each kilometre, crossings, gravity levels | Orthomosaic on khasra maps (GeoTIFF, SHP), terrain model (GeoTIFF), sections (DWG, PDF)
 Send us the site KML or chainage and the outputs you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -2487,7 +2539,7 @@ Hill terrain under forest is mapped with LiDAR, which reaches the ground between
 Steep slopes, cloud and forest make ground survey slow in the hills. A drone covers a long stretch quickly, and LiDAR reaches the ground under trees where photos cannot.
 Every survey is tied to DGPS ground control and checked against independent checkpoints, and delivered as drawings, GIS layers and reports in your coordinate system. Read what each deliverable is and what decides the cost .
 ## Survey work we do in Northeast India
-Landslide and slope stability. For a private client we investigated the road-side slopes of a hill road corridor of about 66 km in Assam with drone LiDAR along the full length, 66 seismic refraction profiles and detailed geological mapping at 7 critical locations. Every stretch was ranked by hazard, with inputs for protection design. Field work took about three weeks in the post-monsoon dry season ( Assam case study ).
+Landslide and slope stability. For a private client we investigated the road-side slopes of a hill road corridor of about 66 km in Assam with drone LiDAR along the full length, 66 seismic refraction profiles and detailed geological mapping at 7 critical locations. Every stretch was ranked by hazard, with inputs for protection design. Field work took about three weeks in the post-monsoon dry season ( Assam case study ). See how a landslide survey by drone in India is done.
 LiDAR under forest. On that corridor the LiDAR was flown 60 to 80 m above ground with multiple returns, so the point cloud was classified into a bare-earth DTM under the vegetation.
 Hill highways. Our first highway drone work, in October 2020, was imagery, video and survey for NHIDCL projects in Nagaland and Manipur. Monthly highway records are tied to DGPS control.
 ## What to plan for in Northeast India
@@ -2565,7 +2617,7 @@ Visual condition of the corridor | What an inspector would note on a site walk, 
 A ground survey with DGPS and total station measures one point at a time, so a long corridor takes weeks. A DATA PKT drone team captures around 5 sq km of survey data in a day , which is then mapped and analysed in the office.
 On a linear corridor such as a highway, one team captures about 35 km of drone imagery for photogrammetry, or about 50 km of aerial video, in a day , and DATA PKT has more than 20 drone pilots (a team of about 22) to put in the field. Ground instruments are still used, but only where they matter most: for the control points that fix the map to real coordinates, for checkpoints that prove the accuracy, and for detail the drone cannot see.
 ## Why highways need a monthly drone record
-In 2021 NHAI made drone video recording mandatory for national highway projects, every month, at every stage: development, construction, and operation and maintenance ( Mobility Outlook, June 2021 ). Videos compare the current month with the previous one and can be used as evidence in disputes (see NHAI's monthly drone video rule for what each video must show). Contractors and private developers use the same record for their own progress reports and billing.
+In 2021 NHAI made drone video recording mandatory for national highway projects, every month, at every stage: development, construction, and operation and maintenance ( Mobility Outlook, June 2021 ). Videos compare the current month with the previous one and can be used as evidence in disputes (see NHAI drone videography for what each video must show). Contractors and private developers use the same record for their own progress reports and billing.
 From a DATA PKT comparative drone video of a highway improvement project in Uttar Pradesh: the same chainage recorded six months apart.
 ## How a monthly cycle runs
 - Package plan: chainages, flight path and camera settings are fixed once, so every month is flown the same way.
@@ -3217,7 +3269,7 @@ Home / Insights / Engineering Scale Plan
 Railways
 # What is an Engineering Scale Plan (ESP) in railway projects?
 An Engineering Scale Plan is the base drawing for almost any change to a railway yard. Here is what it shows, when it is needed, and how drone and LiDAR surveys make it faster and safer to prepare.
-By the DATA PKT survey and GIS engineering team · Published 26 October 2026 · Updated 24 November 2026
+By the DATA PKT survey and GIS engineering team · Published 26 October 2026 · Updated 2 December 2026
 Short answer: ESP stands for Engineering Scale Plan. In railway drawings it is a drawing of a station yard or section, made to scale, that shows the tracks, points and crossings, platforms, buildings, bridges, level crossings and chainages in their true positions. Railways use the approved ESP as the base for yard remodelling, new lines and signalling plans.
 ## What an ESP shows
 - All running lines, loops and sidings, with track centres
@@ -3228,7 +3280,7 @@ Short answer: ESP stands for Engineering Scale Plan. In railway drawings it is a
 - Chainages (kilometrage) along the line
 A yard ESP built as layers on one control network. Tracks, points, structures, drainage and the land boundary are kept as separate layers, so each can be checked, issued and updated on its own.
 ## When an ESP is needed
-An up-to-date ESP is usually needed whenever the layout of a yard or section is going to change: yard remodelling, new lines, doubling or tripling , new platforms, goods terminals and sidings. Other drawings, such as signal interlocking plans, are typically prepared from the approved ESP, so errors in the ESP flow into everything that follows.
+An up-to-date ESP is usually needed whenever the layout of a yard or section is going to change: yard remodelling, new lines, doubling or tripling (planned through a railway final location survey ), new platforms, goods terminals and sidings. Other drawings, such as signal interlocking plans, are typically prepared from the approved ESP, so errors in the ESP flow into everything that follows.
 ## How an ESP used to be prepared
 Traditionally, survey teams measured the yard on foot with total stations and tapes. In busy yards this means long hours working next to live tracks, with the work squeezed into traffic blocks, and it is easy to miss details that are only noticed later.
 ## How drones and LiDAR change it
@@ -3243,7 +3295,7 @@ Traditionally, survey teams measured the yard on foot with total stations and ta
 - Safety: far less time for staff on or near live tracks.
 - Completeness: the orthomosaic records the whole yard, so missed details can be checked without another site visit.
 - Reuse: the same survey supports drainage plans, land plans and progress monitoring later.
-Learn more about our ESP and DPR surveys and railway survey work .
+Learn more about our Engineering Scale Plans for railways and railway drone survey work.
 Planning a survey? Tell us the site and the outputs you need.
 Send an enquiry Call +91 8448559100
 ## Frequently asked questions
@@ -3567,12 +3619,15 @@ Yes. Drawings and contours come as DWG or DXF for CAD, layers as shapefiles or G
 === https://datapkt.com/insights/landslide-survey-india.html ===
 Home / Insights / Landslide survey in India
 Landslides and slopes
-# Landslide survey in India: methods, standards and what it costs
-How a landslide survey is done in India: drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost.
-By the DATA PKT survey and GIS engineering team · Published 2 November 2026
+# Landslide survey in India by drone: methods, standards and cost factors
+How a landslide survey by drone is done in India: drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost.
+By the DATA PKT survey and GIS engineering team · Published 2 November 2026 · Updated 2 December 2026
 Short answer: a landslide survey finds which slopes may fail, why, and what will hold them. In India it normally combines four things: a drone LiDAR terrain model, seismic refraction and boreholes for the ground below, geological mapping of rock and joints, and a stability analysis in dry, monsoon and earthquake conditions. The result is a hazard map, a priority list and the design inputs for drainage, soil nails, anchors, mesh and rockfall barriers.
 ## Why landslide surveys matter in India
 The Geological Survey of India estimates that about 12.6% of India's land area, outside snow-covered ground, is prone to landslides, across the Himalaya, the Northeast, the Western Ghats and the Nilgiris. Heavy monsoon rain, steep cut slopes beside new roads and railways, weathered rock and earthquakes combine to trigger failures every year. A survey before protection works are chosen puts money where the risk actually is.
+## What does a drone add to a landslide survey?
+A drone, usually carrying LiDAR, gives a landslide survey its terrain: a bare-earth model of the slope under trees, contours, slope-angle maps, cross-sections and 3D models, along with cracks, scarps and drainage paths. Repeat flights measure movement. A drone cannot see soil thickness or rock strength, so seismic refraction, boreholes and geological mapping are still needed.
+DATA PKT covers the investigation and surveys, the stability analysis and design inputs, and the design of protection systems. We do not install protection works.
 ## The four parts of a landslide survey
 Desk study · alignment data · drone permission · DGPS control network DRONE LiDAR the surface SEISMIC REFRACTION what lies below GEOLOGICAL MAPPING how the material behaves DTM, contours, sections slope angle, scarps, 3D P-wave velocity sections soil thickness, rock depth RMR, GSI, SMR, joints strength c' and φ' Integrated ground model geometry + layering + strength Slope stability analysis factor of safety: dry, saturated, earthquake Hazard zonation · priority list · protection design inputs
 How the survey streams combine into one ground model, a stability analysis and a hazard map.
@@ -3604,12 +3659,14 @@ Where do we act first? | Hazard zonation | Low / Medium / High / Critical map an
 - IS 8764 : point-load strength of rock
 - IS 15681 : seismic refraction method
 - IRC:SP:55 : traffic management in road work zones; Drone Rules, 2021 for drone operations
-## What you should receive
-- LiDAR point cloud, DTM, contours, orthophoto, slope maps, cross-sections and 3D models
-- Seismic refraction field data, tomograms and interpreted sections
-- Geological maps and sections, joint data, stereonets, RMR/GSI/SMR, strength parameters
-- Stability analysis for each critical section, hazard zonation map and priority list
-- Remedial recommendations and protection design inputs, or the protection design itself
+## What should a landslide survey deliver, and in which formats?
+A landslide survey should deliver the terrain data, the subsurface and geological data, the stability analysis and the remedial design inputs, each in a format the owner's engineers can open: point clouds and terrain models for GIS and CAD, seismic field data with tomograms, geological sheets, and a report with a hazard map and priority list.
+Deliverable | Contents | Format
+Drone LiDAR terrain data | Classified point cloud, DTM and DSM, contours, orthophoto, slope-angle maps, cross-sections, 3D models | LAS/LAZ, GeoTIFF, DWG/DXF, SHP, OBJ, KMZ
+Seismic refraction | Field data, velocity tomograms, interpreted sections and depth to competent strata | SEG-2 field data; sections in the report
+Engineering geology | Geological plans and sections, joint data, stereonets, RMR/GSI/SMR sheets, strength parameters | Drawings and sheets in the report
+Stability analysis and hazard zonation | Factor of safety for each critical section (dry, saturated, earthquake), hazard map and priority list | Integrated report, with all data on a drive in your coordinate system
+Protection design | Design inputs, or concept and design drawings with parameters and quantities for each stretch | Drawings and report
 ## Common protection measures
 Failure type | Typical measures
 Water-driven shallow slides | Surface and sub-surface drainage, re-grading, vegetation, erosion-control mats
@@ -3625,7 +3682,7 @@ Toe erosion beside rivers | Toe walls, gabions, river training
 - Accuracy and deliverables: point density, section spacing, 3D models.
 - Design scope: design inputs only, or full protection design with drawings and quantities.
 ## An example: 66 km of road-side slopes in Assam
-DATA PKT investigated about 66 km of road-side slopes in Assam, in seismic Zone V with heavy monsoon rain: drone LiDAR of the full corridor, 66 seismic refraction profiles, geological mapping at 7 critical locations and a stability report with stretch-wise hazard ranking and protection design inputs, in about nine weeks. Read the case study or see our landslide and slope stability service .
+DATA PKT investigated about 66 km of road-side slopes in Assam, in seismic Zone V with heavy monsoon rain: drone LiDAR of the full corridor, 66 seismic refraction profiles, geological mapping at 7 critical locations and a stability report with stretch-wise hazard ranking and protection design inputs, in about nine weeks. Read the case study or see our landslide and slope stability investigation service.
 Send us the site KML or chainage and the outputs you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -3694,9 +3751,9 @@ Call +91 8448559100 , email consult@datapkt.com , or visit us at 434, 4th Floor,
 === https://datapkt.com/insights/drone-survey-for-highway-dpr.html ===
 Home / Insights / Drone survey for highway DPRs
 Highways
-# Drone survey for highway DPRs: what consultants need
-What a Detailed Project Report survey must deliver under IRC:SP:19, which parts a drone does well, which still need ground instruments, and what to write into the scope so the data passes review.
-By the DATA PKT survey and GIS engineering team · Published 27 October 2026
+# Drone survey for highway DPR: what consultants need
+What a drone survey for a highway DPR (Detailed Project Report) must deliver under IRC:SP:19, which parts a drone does well, which still need ground instruments, and what to write into the scope so the data passes review.
+By the DATA PKT survey and GIS engineering team · Published 27 October 2026 · Updated 2 December 2026
 Short answer: a highway DPR needs a strip plan of the whole right of way, contours, cross-sections at set intervals and a levelled benchmark network tied to one datum. A drone survey on DGPS control delivers the strip plan, contours and cross-sections for the whole corridor in one pass. Benchmarks, levelling and hidden detail at culverts and bridges still need DGPS, auto level or total station on the ground.
 ## What the DPR survey has to deliver
 The Indian Roads Congress manual IRC:SP:19-2001, Manual for Survey, Investigation and Preparation of Road Projects sets out what the survey behind a road DPR must contain. It specifies outputs and accuracy, not the instrument. The figures below are from the 2001 edition; the consultancy's terms of reference can ask for more.
@@ -3731,6 +3788,16 @@ Most disputes over drone data in a DPR come from a vague scope. Put these in the
 - Deliverables and formats: orthomosaic (GeoTIFF), DTM, contours, strip plan and cross-sections in CAD, point cloud (LAS/LAZ) if LiDAR, and the benchmark register.
 - Ground work included: benchmark levelling, structure details and the stretches the drone cannot see, so nothing is left between two contractors.
 - Permissions: who obtains drone flight permission where the corridor crosses controlled airspace.
+## What does a drone survey for a highway DPR deliver?
+A drone survey for a highway DPR delivers the base data the design is drawn on: an orthomosaic of the right of way, a ground-only terrain model, contours, a CAD strip plan, longitudinal and cross-sections, and a checkpoint accuracy report. LiDAR adds a classified point cloud where trees hide the ground. Benchmarks and hidden details come from ground survey.
+Deliverable | Used for | Format
+Orthomosaic | Strip plan digitising and checking existing features | GeoTIFF; KMZ for quick viewing
+Terrain model (DTM) and surface model (DSM) | Levels, earthwork and drainage design | GeoTIFF
+Contours | Alignment and gradient design at the interval in the scope | DWG, DXF or SHP
+Strip plan of the right of way | Existing carriageway, structures, utilities and land features at 1:1,000 or 1:2,500 | DWG and PDF
+Longitudinal and cross-sections | Formation design and quantities, re-cut if the alignment shifts | DWG and PDF
+LiDAR point cloud (where flown) | Ground under trees and in hilly stretches | LAS, LAZ
+Accuracy report and benchmark register | Proof of accuracy against independent checkpoints and GTS benchmarks | Agreed per project
 ## Common problems that send data back
 - Contours drawn from the surface model, so trees, trucks and buildings appear as humps in the ground.
 - No independent checkpoints, so the accuracy claim cannot be verified.
@@ -3739,8 +3806,8 @@ Most disputes over drone data in a DPR come from a vague scope. Put these in the
 - Strip plans missing utilities and structures that were visible in the imagery but not digitised.
 ## How DATA PKT works on highway projects
 DATA PKT is a drone service provider empanelled with NHAI in three zones, and has captured more than 3 lakh km of highway data in six years for authorities and contractors ( highway drone monitoring case study ). For DPR and ESP work we set DGPS control first, fly the corridor, build the terrain model, check it against independent checkpoints and draft the plans in CAD, with ground survey where the drone cannot see.
-A DATA PKT drone team captures around 5 sq km of survey data in a day. See our roads and highways services and ESP and DPR surveys . Once construction starts, NHAI also requires a monthly video of the project: see what monthly NHAI drone videography must show .
-Related reading: drone survey vs DGPS and total station , how accurate a drone survey is and what decides the cost .
+A DATA PKT drone team captures around 5 sq km of survey data in a day. See our NHAI drone survey and highway services and ESP and DPR surveys . Once construction starts, NHAI also requires a monthly video of the project: see what NHAI drone videography must show each month.
+Related reading: drone survey vs DGPS and total station , how accurate a drone survey is and drone survey cost per km and per acre .
 Source: IRC:SP:19-2001 , clauses 8.2–8.3 and 12.2–12.4. Check the edition and terms of reference that apply to your project.
 Send us the alignment KML or chainages and the DPR deliverables you need. We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
@@ -3857,9 +3924,9 @@ A geotagged map of every anomaly, its type and severity, the table, string and m
 === https://datapkt.com/insights/nhai-highway-drone-videography.html ===
 Home / Insights / Highway drone videography for NHAI
 Highways
-# Highway drone videography for NHAI projects: what the monthly video must show
-NHAI's monthly drone video rule in plain words: who has to fly, what every frame must show, how videos reach Data Lake, how to plan a long corridor, and how the footage stands up as evidence.
-By the DATA PKT survey and inspection team · Published 23 November 2026 · 10 min read
+# NHAI drone videography: what the monthly highway video must show
+NHAI drone videography in plain words: who has to fly, what every frame must show, how videos reach Data Lake, how to plan a long corridor, and how the footage stands up as evidence.
+By the DATA PKT survey and inspection team · Published 23 November 2026 · Updated 2 December 2026 · 10 min read
 Short answer: every NHAI project, in every contract mode, must record the highway by drone every month and upload last month's and this month's videos side by side to NHAI's Data Lake portal (Policy Circular 18.69, June 2021). The contractor flies during construction, witnessed by the supervision consultant; NHAI flies before construction, at completion and in O&M. A useful video shows chainage, date and the full right of way in every frame, and follows the same flight each month.
 Monthly
 drone video on every NHAI project, all contract modes [1]
@@ -3922,9 +3989,17 @@ NHAI has said the videos are stored permanently on Data Lake and can be used as 
 - Only the finished stretches are filmed, and the problem areas are skipped.
 - Too fast over structures , so the stage of a bridge or ROB can't be judged.
 - Uploaded late , missing the monthly progress report it was meant to support.
+## What does an NHAI drone videography package include?
+A monthly NHAI drone videography package is more than a video. It holds the edited video of the stretch with chainage and date on screen, the side-by-side comparison with last month for Data Lake, the unedited originals with their metadata, and a short report of progress and site observations. A survey-grade map is added only when quantities are needed.
+Deliverable | What it shows | Format
+Monthly drone video | The full right of way with chainage, position and date on screen | Video files in the format the Data Lake drone video module asks for [5]
+Side-by-side comparison | Last month's and this month's video running together [1] | As above, uploaded to Data Lake
+Original footage | Unedited files kept as evidence alongside the uploaded edit | Original camera files with metadata
+Video project report | Completion figures for each activity and site observations | Agreed per project
+Orthomosaic and survey (optional) | Lengths, areas, volumes and deviation from design, flown on the same day | GeoTIFF; drawings in DWG
 ## How DATA PKT runs monthly highway videography
 Over six years our teams have captured more than 3 lakh km of highway data for authorities and private contractors, and more than 70,000 km in FY 2026-27. Each team plans about 50 km of videography or 35 km of survey imagery a day, and we have more than 20 pilots. We are empanelled with NHAI in three zones for monthly drone survey work.
-Every video carries chainage, position and date on screen, follows the same flight plan each month, and is delivered ready for Data Lake, with the originals archived. Read the highway drone monitoring case study and see our highway survey services .
+Every video carries chainage, position and date on screen, follows the same flight plan each month, and is delivered ready for Data Lake, with the originals archived. Read the highway drone monitoring case study and see our NHAI drone survey services.
 ## Sources
 - NHAI Policy Circular No. 18.69, Mandatory monthly drone video recording of project highway during the development, construction and O&M period, 10 June 2021 (copy). www.scribd.com
 - Deccan Herald, NHAI makes drone survey mandatory for all national highway projects, 16 June 2021. www.deccanherald.com
@@ -4915,7 +4990,7 @@ Home / Insights / Railway final location survey
 Railway surveys
 # Railway final location survey (FLS) by drone and LiDAR: what it covers
 The final location survey fixes a new railway line on the ground and produces the plans, sections and estimates the project is sanctioned on. Here is what it must deliver under the Indian Railways Engineering Code, and where drone photogrammetry and LiDAR with DGPS control fit.
-By the DATA PKT survey and GIS engineering team · Published 25 November 2026 · 10 min read
+By the DATA PKT survey and GIS engineering team · Published 25 November 2026 · Updated 2 December 2026 · 10 min read
 Short answer: a final location survey (FLS) is the last and most detailed survey before a railway project is sanctioned. It fixes the centre line, curves and gradients, and produces detailed plans, longitudinal and cross-sections, bridge and yard plans and the data for the detailed estimate [1] [2] . A drone or aerial LiDAR survey, tied to DGPS control and bench marks, supplies most of the topography; centre-line pegging, pillars, soil investigation and river studies remain ground work.
 ## Where the FLS sits in railway project planning
 The Indian Railways Code for the Engineering Department links each survey stage to a report. A reconnaissance survey supports a feasibility study, a Preliminary Engineering-cum-Traffic Survey (PETS) leads to a Techno-Economic Survey Report, and a final location survey leads to the Project Report, which carries the detailed estimate and the abstract cost of the project [2] .
@@ -4961,8 +5036,8 @@ Ground control for a railway corridor. GCPs alternate on both sides of the align
 - Accuracy report: residuals at independent checkpoints reported as RMSE in X, Y and Z.
 - Vertical accuracy matters most. Earthwork quantities come from the difference between ground and formation levels, so a small bias in the terrain model becomes a large error in the estimate.
 How GSD, GCP spacing and RTK or PPK positioning set the achievable accuracy is explained in how accurate is a drone survey .
-## Deliverables and file formats
-The output of a drone or LiDAR survey for an FLS should be ready for the alignment designer and the estimator, not only a map. A typical set:
+## What deliverables and file formats does a railway FLS survey need?
+A drone or LiDAR survey for a railway final location survey should give the alignment designer and the estimator ready-to-use files, not only a map: an orthomosaic, a terrain model with contours, a point cloud, detailed plans with L-sections and cross-sections, bridge site plans, land plans and a control and accuracy report. A typical set:
 Deliverable | Format | Used for
 Orthomosaic of the corridor | GeoTIFF | Base for plans, land plans and route review
 Terrain model and contours | GeoTIFF, DWG | Alignment design, earthwork, drainage
@@ -4981,7 +5056,7 @@ What each of these products is, and how it differs from the others, is covered i
 - Hidden services. Buried cables, pipelines and drains do not appear in aerial data. Utility records and ground checks are still needed for the shifting estimate [3] .
 - Land plans on the wrong base. Revenue maps must be fitted carefully to the orthomosaic; a poor fit puts the land boundary in the wrong field.
 ## How DATA PKT works on railway surveys
-DATA PKT has prepared more than 60 yard plans, Engineering Scale Plans and drainage plans for railway divisions from drone survey with DGPS ground control; read the railway yard and drainage plans case study . Our in-house GIS team turns the survey data into CAD drawings and GIS layers. See railway and metro surveys , ESP and DPR surveys and railway drone inspection .
+DATA PKT has prepared more than 60 yard plans, Engineering Scale Plans and drainage plans for railway divisions from drone survey with DGPS ground control; read the railway yard and drainage plans case study . Our in-house GIS team turns the survey data into CAD drawings and GIS layers. See our railway drone survey services, Engineering Scale Plans for railways and railway drone inspection .
 ## Sources
 - Indian Railways Code for the Engineering Department, Chapter IV: Reconnaissance, Preliminary and Final Location Surveys (paras 401–474). indianrailways.gov.in
 - Indian Railways Code for the Engineering Department, Chapter V: Engineering Surveys, reports and estimates (paras 501, 545, 553–555). indianrailways.gov.in
@@ -5349,7 +5424,7 @@ Home / Services
 Services
 # Drone survey, LiDAR, GIS and inspection services
 Every DATA PKT service on one page: survey and mapping, infrastructure survey and design, inspection, and the sectors we work in.
-In short: DATA PKT surveys, maps and designs for infrastructure across India. Our 20+ drone pilots fly photogrammetry, LiDAR and thermal surveys tied to DGPS ground control, and our in-house GIS team turns the data into drawings and models. We have collected 3 lakh+ km of highway data in six years and are empanelled with NHAI in three zones.
+In short: DATA PKT is a drone survey company in India that surveys, maps and designs for infrastructure across the country. Our 20+ drone pilots fly photogrammetry, LiDAR and thermal surveys tied to DGPS ground control, and our in-house GIS team turns the data into drawings and models. We have collected 3 lakh+ km of highway data in six years and are empanelled with NHAI in three zones.
 Jump to: Survey and mapping · Infrastructure · Inspection · Sectors · Tools and guides
 ## Survey and mapping
 Survey data tied to DGPS ground control, processed by our in-house GIS team.
@@ -5723,6 +5798,20 @@ Solar Intelligence runs our drone solar plant inspection service. See also how w
 ## Sources
 - Bureau of Indian Standards, IS 16960 (Part 3):2020 / IEC 62446-3:2017, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography; degree of equivalence: identical under dual numbering. services.bis.gov.in
 - IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography. webstore.iec.ch
+## On this page
+- How it works
+- Survey inputs
+- Office app
+- Expert review
+- IS 16960 standard
+- Reports
+- Client web portal
+- Drone and ground team
+- Getting access
+- FAQ
+Existing clients sign in with the ID from their project administrator.
+Send an enquiry
+Client sign-in
 Planning a thermography survey of your solar plant? Send us the plant capacity, location and layout (KML or CAD). We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions

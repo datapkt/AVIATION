@@ -47,9 +47,9 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [About](https://datapkt.com/about.html): company facts (founded 14 September 2020, NHAI empanelment in three zones, DIPP recognition), how a project runs, sectors and clients
 - [Editorial standards](https://datapkt.com/editorial-standards.html): how the guides are written: team byline, outside facts linked to sources, standards named by number and edition, only approved company figures, clients named only where permitted, published and updated dates, no sponsored content, no published prices, and how to report an error
 - [Services](https://datapkt.com/services.html): every service on one page, grouped into survey and mapping, infrastructure (highways, railways and ESPs, transmission design, slope stability), inspection (solar thermography, power), sectors, and tools and guides
-- [Highways and roads](https://datapkt.com/highways-and-roadways.html): NHAI's monthly drone video rule and our empanelment for it; drone and DGPS survey for highway DPRs, progress monitoring, videography and road mapping; 3 lakh+ km of highway data in six years
-- [Railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
-- [Engineering Scale Plans and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
+- [NHAI drone survey for highways and roads](https://datapkt.com/highways-and-roadways.html): NHAI's monthly drone video rule and our empanelment for it; drone and DGPS survey for highway DPRs, progress monitoring, videography and road mapping; 3 lakh+ km of highway data in six years
+- [Railway drone survey in India: railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
+- [Engineering Scale Plans (ESP) for railways and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
 - [Power and solar](https://datapkt.com/energy.html): drone inspection of transmission and distribution lines, substations, solar plants and wind farms; radiometric thermal and LiDAR; ISO 9712 Level 2 thermographer; clients include NTPC and Adani
 - [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
 - [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors, mines and terrain under vegetation; what sets LiDAR survey cost
@@ -68,7 +68,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Manufacturing](https://datapkt.com/manufacturing.html): drone inspection of factories and industrial assets, inventory tracking and site monitoring
 - [Wildlife and forests](https://datapkt.com/wildlife.html): forest mapping, tree counting, vegetation health, wildlife monitoring and fire detection by drone
 - [Archaeology](https://datapkt.com/archaeology.html): aerial survey and mapping, LiDAR and thermal imaging and excavation support for archaeological sites
-- [GIS mapping and data processing](https://datapkt.com/gis-mapping-services.html): in-house GIS team; GIS layers from drone and LiDAR data, khasra and forest map overlays, GIS to CAD, remote GIS processing and offshore seats offered to firms outside India
+- [GIS mapping services in India and data processing](https://datapkt.com/gis-mapping-services.html): in-house GIS team; GIS layers from drone and LiDAR data, khasra and forest map overlays, GIS to CAD, remote GIS processing and offshore seats offered to firms outside India
 - [Case studies](https://datapkt.com/case-studies/): highway monitoring, railway yard and drainage plans, substation and transmission lines, groundwater recharge, slope stability in Assam, solar thermography data QC in Tamil Nadu
 - [Insights and guides](https://datapkt.com/insights/): drone survey accuracy, costs, deliverables, LiDAR, ESPs, solar thermography, inspection guides and landslide surveys
 - [Atom feed of guides and case studies](https://datapkt.com/feed.xml): new and updated insights guides and case studies, newest first
@@ -77,7 +77,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Privacy and cookies](https://datapkt.com/privacy.html): how the website uses enquiry details and analytics cookies
 
 ## Services in depth
-- [Drone survey cost in India](https://datapkt.com/drone-survey-cost.html): sites quoted per acre or hectare, corridors per km; the six factors that decide the price, and what to send for a quote
+- [Drone survey cost per acre in India](https://datapkt.com/drone-survey-cost.html): sites quoted per acre or hectare, corridors per km; the factors that change a quote, three worked scopes (GCPs, field days, deliverables) without prices, and what to send for a quote
 - [Free drone survey calculators](https://datapkt.com/tools/): hub page for the GSD calculator (before the flight) and the checkpoint RMSE calculator (after processing)
 - [Free drone GSD calculator](https://datapkt.com/tools/gsd-calculator.html): ground sample distance, image footprint and the flight height for a target GSD, with camera presets
 - [Free checkpoint RMSE calculator](https://datapkt.com/tools/rmse-calculator.html): paste surveyed and map coordinates or residuals to get RMSE in X, Y and Z, horizontal RMSE (RMSEr), mean error per axis and the largest residual
@@ -88,7 +88,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 
 ## Regional pages
 - [Where we work](https://datapkt.com/where-we-work.html): regions we survey across India from Gurugram, plus remote GIS processing offered to clients outside India (all projects so far in India)
-- [Drone survey company in Delhi NCR](https://datapkt.com/drone-survey-delhi-ncr.html): drone survey, LiDAR and GIS in Delhi, Gurugram, Faridabad, Noida and Manesar; clients include DMRC, DSIIDC, MCG and FMDA
+- [Drone survey company in Delhi NCR and Gurugram](https://datapkt.com/drone-survey-delhi-ncr.html): drone survey, LiDAR and GIS in Delhi, Gurugram, Faridabad, Noida and Manesar; clients include DMRC, DSIIDC, MCG and FMDA
 - [Drone survey in Uttar Pradesh](https://datapkt.com/drone-survey-uttar-pradesh.html): drone survey, transmission line and substation design, and railway and metro mapping in Uttar Pradesh
 - [Drone survey in Maharashtra and Mumbai](https://datapkt.com/drone-survey-maharashtra.html): drone, LiDAR and GIS surveys for railway projects; clients include MRVC, Central Railway and Konkan Railway
 - [Drone survey in Northeast India](https://datapkt.com/drone-survey-northeast-india.html): drone and LiDAR surveys for highway projects; highway drone surveys for NHIDCL in Nagaland and Manipur since October 2020
@@ -100,7 +100,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Drone topographic survey for solar power plants: what developers need before design](https://datapkt.com/insights/solar-plant-topographic-survey.html): DTM, contours, obstructions and existing drainage; DGPS ground control and checkpoints; photogrammetry or LiDAR; catchments and flow paths from the DTM; deliverables in DWG, SHP, GeoTIFF and LAS
 - [LiDAR vs photogrammetry: which drone survey to choose](https://datapkt.com/insights/lidar-vs-photogrammetry.html): accuracy on open ground and under vegetation, cost and deliverables, and which to choose by project type
 - [Drone vs manual solar panel inspection: which finds more, faster?](https://datapkt.com/insights/drone-vs-manual-solar-panel-inspection.html): coverage, speed, what each finds and misses, IEC TS 62446-3 conditions and the drone-first workflow
-- [Highway drone videography for NHAI projects: what the monthly video must show](https://datapkt.com/insights/nhai-highway-drone-videography.html): NHAI's monthly drone video rule, who flies, what each frame must show and Data Lake uploads
+- [NHAI drone videography: what the monthly highway video must show](https://datapkt.com/insights/nhai-highway-drone-videography.html): NHAI's monthly drone video rule, who flies, what each frame must show and Data Lake uploads
 - [Transmission line drone inspection vs foot patrol: what each one catches](https://datapkt.com/insights/transmission-line-drone-inspection.html): drone, foot patrol or helicopter; thermal hotspot severity and tree clearance by voltage
 - [Railway drone inspection: track, OHE, bridges and yards](https://datapkt.com/insights/railway-drone-inspection.html): OHE thermal checks, track surroundings, bridges under RDSO BS-129, yards and ESPs
 - [Railway final location survey (FLS) by drone and LiDAR: what it covers](https://datapkt.com/insights/railway-final-location-survey.html): where the FLS sits after reconnaissance and PETS, the Engineering Code plans, sections and scales, and how drone and LiDAR survey with DGPS control fit
@@ -111,8 +111,8 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [How to choose a drone survey company in India: a 10-point checklist](https://datapkt.com/insights/how-to-choose-a-drone-survey-company.html): certified pilots, accuracy reports, sample deliverables, references and data ownership
 - [Drone survey deliverables explained: orthomosaic, DSM, DTM, contours and point clouds](https://datapkt.com/insights/drone-survey-deliverables-explained.html): what each deliverable is for and its file formats (GeoTIFF, LAS, DWG, SHP, KMZ)
 - [Drone survey and geomatics glossary](https://datapkt.com/insights/drone-survey-glossary.html): plain-English definitions of GSD, GCP, RTK, DTM vs DSM, RMSE, LAS files, IEC TS 62446-3, PLS-CADD, ESP, OHE and seismic refraction
-- [Drone survey for highway DPRs: what consultants need (IRC:SP:19)](https://datapkt.com/insights/drone-survey-for-highway-dpr.html): strip plan, contours, cross-sections and benchmarks; what a drone does well and what still needs ground survey
-- [Landslide survey in India: methods, standards and what it costs](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
+- [Drone survey for highway DPR: what consultants need (IRC:SP:19)](https://datapkt.com/insights/drone-survey-for-highway-dpr.html): strip plan, contours, cross-sections and benchmarks; what a drone does well and what still needs ground survey
+- [Landslide survey in India by drone: methods, standards and cost factors](https://datapkt.com/insights/landslide-survey-india.html): drone LiDAR, seismic refraction, geological mapping, stability analysis, IS codes and what decides the cost
 - [Point cloud classification explained: LAS classes, ground filtering and QC](https://datapkt.com/insights/point-cloud-classification.html): ASPRS LAS 1.4 class codes, ground filtering methods and failure modes, QC checks, deliverables and what to specify when outsourcing
 
 ## Products
