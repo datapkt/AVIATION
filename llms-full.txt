@@ -51,7 +51,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Railways and metro](https://datapkt.com/railways-and-metro.html): pre-construction and DPR surveys, Engineering Scale Plans of yards, progress monitoring and inspection of track, bridges and structures; 30 yard plans and 31 drainage plans for one division
 - [Engineering Scale Plans and DPR surveys](https://datapkt.com/engineering-scale-planning.html): what an ESP is; ESPs, yard plans and DPR survey data from drone survey on DGPS control, delivered in DWG, SHP, GeoTIFF and LAS
 - [Power and solar](https://datapkt.com/energy.html): drone inspection of transmission and distribution lines, substations, solar plants and wind farms; radiometric thermal and LiDAR; ISO 9712 Level 2 thermographer; clients include NTPC and Adani
-- [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; ISO 9712 Level 2 thermographer
+- [Drone solar plant inspection and thermography to IEC TS 62446-3](https://datapkt.com/thermal-survey.html): radiometric drone thermography of solar PV plants, flown to IEC TS 62446-3 conditions; hotspot, diode and string faults classified and tagged to their place in the plant; classes of abnormality 1 to 3 as per IS 16960 (Part 3); per-panel results on DATA PKT Solar Intelligence; ISO 9712 Level 2 thermographer
 - [LiDAR drone survey](https://datapkt.com/lidar-survey.html): classified point clouds, DTM, DSM and contours for corridors, mines and terrain under vegetation; what sets LiDAR survey cost
 - [Photogrammetry](https://datapkt.com/photogrammetry.html): orthomosaics, DSMs, DTMs, contours and point clouds from drone photos tied to DGPS ground control
 - [Mining](https://datapkt.com/mining.html): stockpile volumes, pit, bench and haul road mapping, and progress monitoring with DTMs, DSMs, 3D models and volume reports
@@ -96,7 +96,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 ## Guides
 - [How accurate is a drone survey? GSD, GCPs and RTK explained](https://datapkt.com/insights/drone-survey-accuracy-gsd-gcp-rtk.html): a few centimetres with RTK or PPK and ground control, proved with independent checkpoints
 - [ESP full form in railways: what is an Engineering Scale Plan?](https://datapkt.com/insights/what-is-an-engineering-scale-plan.html): what an ESP drawing shows, the scales used, who prepares it and how a drone survey produces one
-- [Solar plant drone thermography: what the report should include](https://datapkt.com/insights/solar-plant-drone-thermography-report.html): defect type, location, temperature difference and severity under IEC TS 62446-3
+- [What a solar thermography report should contain (IS 16960 / IEC TS 62446-3 checklist)](https://datapkt.com/insights/solar-plant-drone-thermography-report.html): a 16-item checklist of report contents, classes of abnormality 1 to 3 and who is qualified to inspect
 - [Drone topographic survey for solar power plants: what developers need before design](https://datapkt.com/insights/solar-plant-topographic-survey.html): DTM, contours, obstructions and existing drainage; DGPS ground control and checkpoints; photogrammetry or LiDAR; catchments and flow paths from the DTM; deliverables in DWG, SHP, GeoTIFF and LAS
 - [LiDAR vs photogrammetry: which drone survey to choose](https://datapkt.com/insights/lidar-vs-photogrammetry.html): accuracy on open ground and under vegetation, cost and deliverables, and which to choose by project type
 - [Drone vs manual solar panel inspection: which finds more, faster?](https://datapkt.com/insights/drone-vs-manual-solar-panel-inspection.html): coverage, speed, what each finds and misses, IEC TS 62446-3 conditions and the drone-first workflow
@@ -744,6 +744,15 @@ Every fault located
 Each fault tagged to its place in the plant, so the O&M team can find it
 Thermal surveys utilize unmanned aerial vehicles (UAVs) equipped with thermal imaging cameras to capture the infrared radiation emitted by objects and surfaces. This advanced technology enables the detection and visualization of temperature variations across surveyed areas, offering a wide array of applications in various industries.
 On a solar plant, each inspection follows the steps set out in how we inspect a solar plant , from site assessment to the defect report.
+## Drone solar plant inspection in India: quick answers
+### What is drone solar plant inspection?
+Drone solar plant inspection is a survey in which a drone with a radiometric thermal camera and an RGB camera flies over a running solar plant. Faults that make heat, such as hotspots, failed bypass diodes and open strings, show in the thermal image, and each is tied to its panel with GPS so the O&M team can fix it.
+### Which standard applies to solar thermography in India?
+In India the standard is IS 16960 (Part 3):2020, which the Bureau of Indian Standards lists as identical to IEC TS 62446-3:2017, the international specification for outdoor infrared thermography of PV modules and plants [8] [9] . It sets requirements for the measurement equipment, ambient conditions, inspection procedure, inspection report, personnel qualification and a matrix for thermal abnormalities [9] .
+### How long does a drone inspection of a 100 MW solar plant take?
+Typical industry ranges for a 100 MW plant are 3 to 5 flying days by drone against 50 to 100 team-days for a manual ground survey with handheld cameras, and a report in 1 to 2 weeks rather than 3 to 6. These are typical ranges, not a commitment: layout, weather and the required site conditions decide the time.
+### Who carries out DATA PKT's solar plant inspections?
+DATA PKT Infra & Geomatics is a drone survey, mapping and GIS company in Gurugram, founded on 14 September 2020 and recognised as a start-up by DIPP. Our thermal team includes a thermographer certified to ISO 9712 Level 2, we have 20+ drone pilots, and our power-sector clients include NTPC and Adani.
 ## Why plant owners inspect by drone
 A solar module that is ageing normally loses output slowly. A review of nearly 2,000 measured degradation rates by researchers at the US National Renewable Energy Laboratory (NREL) found a median of 0.5 percent a year [1] . Faults behave differently. A failed bypass diode, an open string or a blown combiner fuse takes a fixed share of generation offline at once and keeps it offline until someone finds it. On a large plant, monitoring at inverter level may show this only as a small dip in a large total, without saying which string or module is at fault.
 ### How large the losses are
@@ -792,12 +801,39 @@ String off | A full string of modules warmer than the strings next to it | Blown
 PID or patchwork heating | Several warm cells in an irregular, patchwork pattern | Cell degradation, potential-induced degradation (PID) | Group the affected modules by string and inverter; investigate PID | Medium
 Soiling and shading | Irregular warm areas with soft edges | Dust, bird droppings, vegetation, nearby structures | Clean, trim, or plan around fixed shade | Low to medium
 Junction box or connector | A small, very hot point at the junction box or cable | Loose, corroded or poorly crimped connection | Repair promptly; it can be a fire risk | High
+## Defect classes 1 to 3 as per IS 16960 (Part 3)
+Every confirmed defect in our report gets a class of abnormality from 1 to 3 as per IS 16960 (Part 3), the Indian adoption of IEC TS 62446-3. An expert assigns the class and a recommended action after reviewing the thermal and RGB evidence for each finding. Class 1 means no abnormality; class 3 is a safety-relevant thermal abnormality.
+Class of abnormality | What it means | Expected action
+Class 1 | No abnormality: the element behaves as its operating condition and design explain | No action; kept on record so the next survey can be compared
+Class 2 | Thermal abnormality | Find the cause and, if necessary, correct it within a reasonable time
+Class 3 | Safety-relevant thermal abnormality, with a risk of electric shock or fire | Take the affected part out of operation, then verify and correct the fault
+The class meanings above follow published summaries of the standard [10] [11] ; the standard itself allocates module abnormalities to classes in a normative matrix (Annex C) [12] . The class says how serious a finding is; within the same class, the O&M team still ranks repairs by temperature difference and the number of modules affected, as in the priority column of the defect table above.
+## Site conditions and camera requirements
+A thermal image taken outside the required conditions can hide faults or show faults that are not there. We check these conditions for every flight, and a report stays DRAFT until the expert review and the inspection conditions are complete.
+Requirement | What we check | Why it matters
+Irradiance | At least 600 W/m² in the plane of the modules | Faults show as heat only when enough current flows through the modules
+Wind | Up to 4 Beaufort | Wind cools the modules and can mask a fault
+Cloud | Cumulus cloud up to 2 okta | Passing shadow changes irradiance faster than module temperature can follow
+Thermal camera | 8–14 µm band, 0.1 K sensitivity, calibration not older than two years | Small temperature differences must be measured, not only seen
+Resolution | At most 3 cm per pixel, 5 × 5 pixels per cell | Single-cell hotspots stay visible and measurable
+View angle | Above 30° to the module plane | At shallow angles the glass reflects the sky and the reading is unreliable
 ## What you receive
-Deliverable | What it shows | Format
-Raw radiometric thermal imagery | Thermal images in which every pixel carries a temperature value, for your own processing | Agreed per project
-Geotagged thermal and visual images | The thermal image and the RGB image of the same position, so heat and visible damage can be compared | Agreed per project
-Thermal map of the plant | The raw thermal data processed into thermal maps of the plant, showing where each hotspot and anomaly is | Agreed per project
-Hotspot report | Each anomaly classified and tagged to its place in the plant, integrated with GPS data | Agreed per project
+Results are delivered on DATA PKT Solar Intelligence , our own platform for solar panel inspection: field data is processed offline in our office, an expert reviews every defect, and only reviewed results are published to a secure client web portal.
+- A defect register, panel by panel. Each defect with its panel ID, class of abnormality as per IS 16960 (Part 3), recommended action, GPS position and thermal and RGB evidence images.
+- A PDF inspection report. Summary, inspection conditions, block maps and an evidence sheet for each defect, with a clause-by-clause table showing where the standard is met and stating any deviation openly.
+- Excel, CSV and GIS files. The full panel register, KML for field teams, GeoJSON and GeoPackage.
+- A client web portal. A project dashboard, a WebGIS map with every panel coloured by its worst finding, and an anomaly table you can filter by block, class or defect type and export.
+- Raw radiometric imagery on request. Thermal images in which every pixel carries a temperature value, so your own team or a third party can analyse them again.
+- A clear status. A report stays DRAFT until the expert review and the inspection conditions are complete.
+For a checklist you can use to judge any provider's report, see what a solar thermography report should contain .
+## Drone and ground team: who checks what
+### Does a drone inspection replace the ground team?
+No. The drone finds, and the ground team fixes. The drone checks every module and flags hotspots, bypass diodes, open strings, soiling, shading, cracked glass and vegetation, each on its panel with GPS. The ground team then goes only to the flagged panels and checks what a drone cannot see from the air.
+On the ground, the team checks cables and MC4 connectors under the panels, junction boxes and earthing, and runs IV-curve and insulation tests. Typical industry ranges for a 100 MW plant, not DATA PKT figures:
+Parameter | Manual ground survey (handheld IR) | Drone survey (thermal + RGB)
+Field time | 50–100 team-days | 3–5 flying days
+Daily output | 1–2 MW per team per day | 20–40 MW per drone per day
+Report ready | 3–6 weeks | 1–2 weeks
 ## What the inspection covers, and what a drone thermal survey does not replace
 A drone thermal survey is a screening method for faults that make heat. It is one part of a plant's testing and maintenance regime, not the whole of it. The lists below describe general industry practice, not the scope of any one contract.
 ### What a thermal flight covers
@@ -816,6 +852,7 @@ A thermal flight screens every module in the area flown for faults that make hea
 - Confirming the cause. A thermal anomaly tells the ground team where to look. Confirming the cause, for example whether a diode is shorted or open, needs a check at the module.
 A good inspection plan uses the drone to find and map every fault that makes heat, then sends the ground team only where the drone points. Read the full comparison in drone vs manual solar panel inspection .
 ## Sources
+Updated 2 December 2026
 - D. C. Jordan and S. R. Kurtz (NREL), Photovoltaic degradation rates: an analytical review, Progress in Photovoltaics, vol. 21, 2013. research-hub.nrel.gov
 - Raptor Maps, Global Solar Report 2026 (2025 data). pages.raptormaps.com
 - PV Tech, PV project power loss doubled in last five years: Raptor Maps. www.pv-tech.org
@@ -823,6 +860,11 @@ A good inspection plan uses the drone to find and map every fault that makes hea
 - IEA PVPS Task 13, Review of failures of photovoltaic modules, Report IEA-PVPS T13-01:2014. iea-pvps.org
 - IEA PVPS Task 13, Review on infrared and electroluminescence imaging for PV field applications, Report IEA-PVPS T13-10:2018. iea-pvps.org
 - Hioki, Maintenance of solar PV systems according to the IEC 62446-1 standard (test categories). www.hioki.com
+- Bureau of Indian Standards, IS 16960 (Part 3):2020, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography; identical under dual numbering to IEC 62446-3:2017. services.bis.gov.in
+- IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography (abstract). webstore.iec.ch
+- Clearspot.ai, Thermal drone inspection for solar farms: technical guide (CoA 1 to 3 names). clearspot.ai
+- Atlas Duo, IEC TS 62446-3: termografia fotovoltaica spiegata semplice (classes, actions and report contents; in Italian). www.atlasduo.it
+- VDE Verlag, IEC TS 62446-3:2017 preview (table of contents: clause 7.3.2 classes of abnormalities, clause 8 inspection report, Annex B qualification of personnel, Annex C matrix for thermal abnormalities). assets.vde-verlag.de
 ## Our Features
 ### Fast Data Delivery
 Our dedicated team of GIS experts works tirelessly to swiftly process and analyze drone survey data, ensuring prompt delivery, often ahead of schedule.
@@ -833,38 +875,22 @@ Our GIS engineers, drone pilots and software engineers work in shifts so survey 
 ### Advanced Equipment
 Drones and sensors are chosen to suit each survey: camera, LiDAR, thermal or multispectral.
 ## Frequently asked questions
-Q: What is a drone thermal survey?
-A drone thermal survey uses an infrared camera on a drone to measure surface temperature across a site. Faults that change temperature, such as failing solar cells, loose electrical joints or water ingress, become visible in the thermal image.
-Q: When should a solar thermal inspection be flown?
-In clear, steady sunlight with the plant operating, usually around midday. The widely used standard for aerial thermography of PV plants, IEC TS 62446-3, sets a minimum irradiance of 600 W/m² on the modules.
-Q: What defects can thermal drones find in a solar plant?
-Hot spots and cell cracks, bypass diode faults, open or disconnected strings, junction box overheating, potential induced degradation patterns, and soiling or shading.
-Q: What is the difference between radiometric and non-radiometric thermal cameras?
-A radiometric camera records a temperature value for every pixel, so each defect can be measured and compared. A non-radiometric camera only shows relative hot and cold areas. Inspection reports need radiometric data.
-Q: What does a solar thermography report include?
-Each defect with its class, its position on the plant layout, the thermal and visual images, and the temperature difference to healthy modules, with a summary by block or inverter so repairs can be planned.
 Q: Does the plant need to shut down for a drone thermal inspection?
 No. The plant must be running, because a fault only shows as heat when the modules are producing power. The flight is made during normal operation, in steady sunlight, and is coordinated with the plant team so that no blocks are switched off or curtailed.
 Q: Is a drone thermal inspection compliant with IEC TS 62446-3?
-Only if it meets the standard's conditions, resolution, personnel and reporting requirements; a drone does not make an inspection compliant by itself. The conditions include irradiance of at least 600 W/m² on the modules, cloud cover of no more than 2 okta, wind of no more than 4 Beaufort and a resolution of about 3 cm per pixel, and the thermographer should hold a recognised certification such as ISO 9712.
+Only if it meets the standard's conditions, resolution, personnel and reporting requirements; a drone does not make an inspection compliant by itself. The conditions include irradiance of at least 600 W/m² on the modules, cloud cover of no more than 2 okta, wind of no more than 4 Beaufort and a resolution of about 3 cm per pixel, and the thermographer should hold a recognised certification such as ISO 9712. In India the same document is published as IS 16960 (Part 3):2020.
+Q: What does a solar thermography report include?
+Each defect with its panel ID, its class of abnormality as per IS 16960 (Part 3), a recommended action, a GPS position and thermal and visual evidence images, together with the conditions during the flight and a summary by block or inverter. Our results are on a client web portal and can be downloaded as PDF, Excel, CSV, KML, GeoJSON and GeoPackage.
 Q: What can a drone thermal inspection not find?
 Cell cracks that have not yet cut a cell off, which electroluminescence (EL) imaging shows; the exact power a string is losing, which an IV-curve trace measures; and faults inside combiner boxes and inverters, which need a physical check on the ground.
-Q: How does a drone thermal inspection differ for rooftop and ground-mounted plants?
-The flight conditions are the same, but the site is not. On a rooftop the flight has to be planned around the building, its occupants, nearby structures and local airspace rules, and the modules often sit at a low tilt close to roof equipment that can give off heat or cast shade. Rooftop arrays are smaller, so they can usually be covered in a short flight. Ground-mounted plants are larger and open, so the work is planned block by block, and access, dust and vegetation between rows matter more.
-Q: Can plants with single-axis trackers be inspected by drone?
-Yes. The modules change angle through the day, so the flight is planned around the tracker position: the camera must view the modules at more than 30° to their plane, and the sun's reflection moves as the trackers turn. A row stuck at the wrong angle or left in stow is itself a fault worth recording. Raptor Maps' 2026 Global Solar Report found that tracker faults contributed nearly 14 percent of the equipment-driven loss in its data set.
-Q: How soon after commissioning should a solar plant be inspected?
-As soon as it is exporting at normal load in steady sunlight, because thermography needs current flowing through the modules to show faults. A baseline survey at commissioning or handover, while the EPC contractor is still responsible for defects, records the faults present from the start so they can be raised with the contractor or the module supplier.
-Q: What weather cancels or pauses a solar thermal flight?
-Anything that takes the plant outside the conditions of IEC TS 62446-3: irradiance below 600 W/m² on the modules, cloud cover above 2 okta or wind above 4 Beaufort. Rain or wet modules, heavy haze or dust that cuts the sunlight, and passing cloud that makes irradiance change quickly also stop useful work, because a module takes several minutes to settle to a new temperature after the light changes. In India the monsoon leaves fewer usable days, so flights are planned for clearer seasons or for clear spells between rain.
-Q: What does the O&M team receive after the inspection?
-In general, a list of anomalies they can work from: each one with its class, its place in the plant, the thermal and visual images, the temperature difference to healthy modules and a priority, with a summary by block or inverter. A plant map with the anomalies marked helps crews find each one on the ground. The raw radiometric images can also be handed over, so the plant's own team or a third party can analyse them again.
 Q: How are anomalies from a solar thermal inspection prioritised?
 By what they risk and what they cost. Hot points at junction boxes, connectors and cables come first, because they can be a fire risk. Faults that take a large share of generation offline, such as strings that are not exporting or failed bypass diodes, come next. Single-cell hotspots, PID patterns and soiling are ranked by their temperature difference to healthy modules, since a large temperature difference usually means a large power loss, and by how many modules are affected. Raptor Maps' 2025 Global Solar Report found that high-priority issues caused about 90 percent of the observed loss, so the ranking matters more than the length of the list.
 Q: How often should a solar plant be inspected by drone?
 At least once a year as part of routine O&M, plus a baseline at commissioning or handover, a survey after hail, high winds or an unexplained drop in yield, and one before a warranty claim. Older plants, plants with a history of faults and plants in hot, dusty climates gain from more frequent surveys, because comparing radiometric data from one survey to the next shows faults that are spreading.
-Q: Do the modules need to be cleaned before a thermal flight?
-No, but it helps to know when they were last cleaned. Soiling shows in the thermal image as soft-edged warm areas, and heavy soiling can hide other faults beneath it. Flying soon after a cleaning cycle makes it easier to tell soiling apart from defects; flying before cleaning shows where soiling is costing the most.
+Q: What weather cancels or pauses a solar thermal flight?
+Anything that takes the plant outside the conditions of IEC TS 62446-3: irradiance below 600 W/m² on the modules, cloud cover above 2 okta or wind above 4 Beaufort. Rain or wet modules, heavy haze or dust that cuts the sunlight, and passing cloud that makes irradiance change quickly also stop useful work, because a module takes several minutes to settle to a new temperature after the light changes. In India the monsoon leaves fewer usable days, so flights are planned for clearer seasons or for clear spells between rain.
+Q: How does a drone thermal inspection differ for rooftop and ground-mounted plants?
+The flight conditions are the same, but the site is not. On a rooftop the flight has to be planned around the building, its occupants, nearby structures and local airspace rules, and the modules often sit at a low tilt close to roof equipment that can give off heat or cast shade. Rooftop arrays are smaller, so they can usually be covered in a short flight. Ground-mounted plants are larger and open, so the work is planned block by block, and access, dust and vegetation between rows matter more.
 Results are delivered on DATA PKT Solar Intelligence , our client web portal with a dashboard, a WebGIS map of every defect and PDF, Excel and GIS downloads. See it in practice: how we checked drone thermography data from a 340 MWp solar plant before analysis , and our guide to what a solar thermography report contains .
 
 === https://datapkt.com/lidar-survey.html ===
@@ -3257,50 +3283,72 @@ Q: How is an ESP prepared with a drone survey?
 Surveyors measure ground control points with DGPS, the drone flies the yard in a short window, and the team builds an orthomosaic and terrain model checked against independent checkpoints. Drafters trace the yard in CAD, the field team verifies turnouts and chainages, and the ESP is delivered in DWG and PDF.
 
 === https://datapkt.com/insights/solar-plant-drone-thermography-report.html ===
-Home / Insights / Solar thermography report
+Home / Insights / Solar thermography report checklist
 Solar
-# Solar plant drone thermography: what the inspection report should include
-A thermal drone flight is only as useful as the report that comes out of it. Use this checklist to plan an inspection and judge whether a report is good enough to act on.
-By the DATA PKT survey and GIS engineering team · Published 26 October 2026 · Updated 24 November 2026
-Short answer: a good solar thermography report lists every defect with its type, exact location (block, string, module), temperature difference and severity, backed by a thermal and a visual image of each one, a plant map, and a record of the conditions during the flight. The widely used standard for aerial thermography of PV plants is IEC TS 62446-3 .
-## Flight conditions that matter
-Thermal images only show faults clearly when the modules are working hard and conditions are stable. IEC TS 62446-3 sets a minimum irradiance of 600 W/m² in the plane of the modules, with clear sky and stable conditions. In practice this means flying around the middle of the day on clear days with the plant running normally.
-- Use a radiometric thermal camera, which records a temperature for every pixel.
-- Record irradiance, ambient temperature, wind and cloud cover during the flight.
-- Fly at a height and angle that give enough thermal resolution on each module and avoid sun reflections.
-## Common defects found
-Defect | How it looks in thermal | Typical cause
-Single-cell hot spot | One cell much hotter than its neighbours | Cell crack, damage or local shading
-Multi-cell or patchwork heating | Several warm cells in a pattern | Cell degradation, potential-induced degradation (PID)
-Substring hot | One third of the module uniformly warmer | Bypass diode active or failed
-Whole module warm | Entire module warmer than others | Module disconnected or open circuit
-String off | A whole row of modules warmer | String fault, fuse or connector failure
-Junction box or connector heating | Small, very hot point at the box or cable | Loose or corroded connection
-Soiling and shading | Irregular warm areas | Dust, bird droppings, vegetation, structures
-## Checklist: what the report should contain
-- Plant details, date, time and the weather and irradiance during the flight.
-- Equipment used, including the thermal camera and whether it is radiometric.
-- A plant map or orthomosaic with every defect marked.
-- For each defect: type, location (block, inverter, string, module), temperature difference against normal modules, and severity.
-- A thermal image and a matching visual image of each defect.
-- A summary table by defect type and severity, with recommended action.
-- Data files your O&M team can use, such as a spreadsheet and GIS layers.
-## What the report is used for
-Owners and O&M teams use the report to prioritise repairs, support warranty claims with module makers, plan cleaning and vegetation control, and compare plant health year on year. A repeat flight after repairs confirms the faults are fixed.
-See our solar plant drone thermography and power sector services.
+# What a solar thermography report should contain (IS 16960 / IEC TS 62446-3 checklist)
+A clause-by-clause checklist to judge whether a drone thermography report on a solar PV plant is complete enough to act on, and to put into your scope of work before the inspection.
+By the DATA PKT survey and GIS engineering team · Published 26 October 2026 · Updated 2 December 2026
+Short answer: a solar thermography report should say who inspected, when and with which camera; record the irradiance, wind and cloud during each flight; list every anomaly located in at least two ways, with its temperature difference, thermal and visual images, class of abnormality and recommended action; and end with a summary of results [4] . In India the standard is IS 16960 (Part 3):2020, identical to IEC TS 62446-3:2017 [1] .
+## Which standard sets out what the report must contain?
+IS 16960 (Part 3):2020 is the Indian Standard for outdoor infrared thermography of PV modules and plants. The Bureau of Indian Standards lists it as identical under dual numbering to IEC 62446-3:2017, and it is maintained by the Solar Photovoltaic Energy Systems Sectional Committee, ETD 28 [1] . A contract can cite either number; the requirements are the same.
+The IEC abstract says the document lays down requirements for the measurement equipment, ambient conditions, inspection procedure, inspection report, personnel qualification and a matrix for thermal abnormalities [2] . The report requirements sit in clause 8, the classes of abnormality in clause 7.3.2, personnel qualification in Annex B and the matrix of module abnormalities in Annex C [3] . The standard is copyright: buy it from BIS or the IEC before you write it into a contract. This page summarises it; it does not replace it.
+## The checklist: 16 items to look for in a report
+Use the table as a tick list when you review a report, or copy it into the scope of work so the provider knows what you expect. Items 1 to 13 come from the standard; items 14 to 16 are good practice that makes the report easier to act on. Where we state our own settings, they are the conditions we check on every DATA PKT inspection.
+# | Report item | What to look for | Where it comes from | Present?
+1 | Inspector and qualification | Who carried out the inspection, and their thermography certification (for example ISO 9712) | Clause 8; Annex B [3] [4] | ☐
+2 | Date, time and location | The plant, the blocks flown and the date and time of each flight | Clause 8 [4] | ☐
+3 | Purpose and scope | Why the inspection was done, which components were inspected, and the orientation and tilt of the modules | Clause 8 [4] | ☐
+4 | Thermal camera | The camera model, and that it is radiometric: a temperature value in every pixel. We record the 8–14 µm band, 0.1 K sensitivity and a calibration not older than two years | Clause 4.2, Table 1 [3] | ☐
+5 | Visual photos | A visual (RGB) photo of each thermal abnormality, taken with the thermal image | Clause 4.3 [5] | ☐
+6 | Ambient conditions | Irradiance, air temperature, wind and cloud measured during each flight. We fly at 600 W/m² or more, wind up to 4 Beaufort and cumulus cloud up to 2 okta | Clauses 4.4 and 5.3 [3] | ☐
+7 | Resolution and view angle | The ground resolution and the angle of view used. We fly at 3 cm per pixel or finer, 5 × 5 pixels per cell, view angle above 30° | Annex A.1 and A.2 [3] | ☐
+8 | Anomaly list, located twice | Every anomaly located in at least two ways, for example its string and position plus a mark on the site plan. We give each defect a panel ID and a GPS position | Clause 8 [4] | ☐
+9 | Image data for each anomaly | For each image: the subject, date and time, the camera settings, and the measured temperature or temperature difference | Clause 8 [4] | ☐
+10 | Temperature differences comparable | Whether temperature differences are projected to nominal irradiance, so surveys flown at different irradiance can be compared | Clause 7.4 [3] | ☐
+11 | Class of abnormality | A class (1, 2 or 3) for every anomaly, allocated using the standard's matrix | Clause 7.3.2, Table 4, Annex C [3] | ☐
+12 | Recommended action | An action for every anomaly that matches its class | Clause 8 [4] | ☐
+13 | Summary of results | A summary of the findings across the plant, by type and class | Clause 8 [4] | ☐
+14 | Compliance statement | A clause-by-clause table showing where the standard is met, with any deviation stated openly | Good practice | ☐
+15 | Usable data files | The anomaly register as Excel or CSV and GIS layers (KML, GeoJSON or GeoPackage) the O&M team can load | Good practice | ☐
+16 | Report status | Whether the report is final, or still a draft pending review or missing conditions | Good practice | ☐
+To keep a copy, print this page or select the table and paste it into a spreadsheet.
+## What do classes of abnormality 1, 2 and 3 mean?
+IEC TS 62446-3 sorts every finding into one of three classes of abnormality (CoA) [6] . Class 1 is no abnormality, class 2 is a thermal abnormality and class 3 is a safety-relevant thermal abnormality, and each class carries an expected action [4] . A report that uses its own severity labels instead of these classes should say how the two map onto each other.
+Class | Meaning | Expected action
+CoA 1 | No abnormality | None; keep on record for comparison with the next survey
+CoA 2 | Thermal abnormality | Find the cause and, if necessary, correct it within a reasonable time
+CoA 3 | Safety-relevant thermal abnormality: risk of electric shock or fire | Take the affected part out of operation, then verify and correct
+## How do you check a thermography report before acting on it?
+Check the report in the order a repair crew would use it: first whether the data is valid, then whether each finding can be found and acted on. Five checks to make:
+- Conditions. Irradiance, wind and cloud are recorded for each flight and were within the limits of the standard throughout.
+- Camera. The thermal camera is radiometric, named, and within its calibration period.
+- Location. Pick any five anomalies and check that each can be found on the site plan and by its string or panel reference without asking the provider.
+- Class and action. Every anomaly has a class of abnormality and a recommended action, and every class 3 finding is listed first.
+- Evidence. Every anomaly has a thermal image, a matching visual image and a measured temperature or temperature difference.
+## Who is qualified to carry out the inspection?
+IEC TS 62446-3 has a normative annex on personnel qualification [3] . Published summaries of the standard say the inspector should be able to work on electrical systems and hold documented thermography competence, that ISO 9712 certification can confirm it, and that detailed inspections call for a PV expert at Level 2 [4] . Ask for the certificate with the report. Our thermal team includes a thermographer certified to ISO 9712 Level 2.
+## How does a DATA PKT report meet this checklist?
+Our reports are produced on DATA PKT Solar Intelligence . Each defect carries a panel ID, a class of abnormality as per IS 16960 (Part 3), a recommended action, a GPS position and evidence images, after an expert has reviewed it. The PDF report includes a clause-by-clause table of where the standard is met, the data comes as Excel, CSV, KML, GeoJSON and GeoPackage, and a report stays DRAFT until the review and the inspection conditions are complete. For the defects a thermal flight finds and how we fly it, see our drone solar plant inspection service.
+## Sources
+- Bureau of Indian Standards, IS 16960 (Part 3):2020 / IEC 62446-3:2017, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography. services.bis.gov.in
+- IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography, edition 1.0, 15 June 2017 (abstract). webstore.iec.ch
+- VDE Verlag, IEC TS 62446-3:2017 preview, table of contents. assets.vde-verlag.de
+- Atlas Duo, IEC TS 62446-3: termografia fotovoltaica spiegata semplice (classes, actions, report contents and personnel; in Italian). www.atlasduo.it
+- iTeh Standards, IEC TS 62446-3:2017 sample pages (clause 4.3, visual photos of thermal abnormalities). cdn.standards.iteh.ai
+- Clearspot.ai, Thermal drone inspection for solar farms: technical guide. clearspot.ai
 Planning a survey? Tell us the site and the outputs you need.
 Send an enquiry Call +91 8448559100
 ## Frequently asked questions
-Q: What should a solar plant drone thermography report include?
-It should record plant details, date, time, weather and irradiance; the equipment used and whether the camera is radiometric; a plant map or orthomosaic with every defect marked; each defect's type, location, temperature difference and severity with matching thermal and visual images; a summary table with recommended actions; and spreadsheet and GIS files for the O&M team.
-Q: Which standard applies to drone thermography of solar PV plants?
-The widely used standard for aerial thermography of PV plants is IEC TS 62446-3. It sets a minimum irradiance of 600 W/m² in the plane of the modules, with clear sky and stable conditions, so that faults show clearly in the thermal images.
-Q: What defects can a thermal drone inspection find on a solar plant?
-Typical findings are single-cell hot spots, multi-cell or patchwork heating linked to cell degradation or PID, hot substrings from active or failed bypass diodes, whole modules warm from disconnection or open circuit, strings off due to fuse or connector faults, junction box and connector heating, and soiling or shading.
-Q: When should a solar thermography drone flight be done?
-In general practice, around the middle of the day on clear days with the plant running normally, so the modules are working hard and conditions are stable. A radiometric thermal camera should be used, and irradiance, ambient temperature, wind and cloud cover recorded during the flight.
-Q: Who analyses your solar thermography data?
-Our thermal team includes a thermographer certified to ISO 9712 Level 2, and our in-house GIS team processes the survey data. ISO 9712 is the international standard for qualifying and certifying non-destructive testing personnel, a scheme that includes infrared thermography.
+Q: What should a solar thermography report contain?
+Who inspected, when, where and with which camera; the irradiance, temperature, wind and cloud measured during the flight; every anomaly located in at least two ways, with its temperature difference, thermal and visual images, class of abnormality and recommended action; and a summary of results. These are the report contents described for IS 16960 (Part 3) / IEC TS 62446-3.
+Q: Is IS 16960 (Part 3) the same as IEC TS 62446-3?
+Yes. The Bureau of Indian Standards lists IS 16960 (Part 3):2020 as identical under dual numbering to IEC 62446-3:2017, the specification for outdoor infrared thermography of PV modules and plants. A contract or scope of work may cite either number.
+Q: What are the classes of abnormality in a solar thermography report?
+IEC TS 62446-3 uses three classes of abnormality. Class 1 is no abnormality. Class 2 is a thermal abnormality whose cause should be found and, if necessary, corrected within a reasonable time. Class 3 is a safety-relevant thermal abnormality, with a risk of electric shock or fire, where the affected part should be taken out of operation, verified and corrected.
+Q: Who should carry out a solar thermography inspection?
+A thermographer with documented thermography competence who can work safely on electrical systems. Published summaries of the standard say ISO 9712 certification can confirm this, with a Level 1 technician for simplified inspections and a Level 2 PV expert for detailed ones. Our thermal team includes a thermographer certified to ISO 9712 Level 2.
+Q: Why does the report need the irradiance during the flight?
+Because the temperature difference of a fault depends on how much current flows through the module, and that depends on irradiance. Without the irradiance, wind and temperature recorded for each flight, temperature differences from two surveys cannot be compared, and the report cannot show that the minimum of 600 W/m² was met.
 Before a report is written, the flight data has to pass quality checks. See our solar thermography data QC case study .
 
 === https://datapkt.com/insights/lidar-vs-photogrammetry.html ===
@@ -3825,7 +3873,7 @@ Drone-first inspection workflow for a solar plant.
 Inspect at commissioning , to catch installation faults while the EPC contractor is still responsible; every year , as routine; after storms or hail ; and before warranties expire , so claims are filed in time. A survey of US plant owners found that of the plants doing routine plant-wide inspections, fewer than half did them more than once a year, largely because inspection was slow and costly [9] . A drone removes most of that cost.
 ## How we inspect solar plants at DATA PKT
 Our thermal team includes a thermographer certified to ISO 9712 Level 2, the kind of qualification IEC TS 62446-3 expects, and our power-sector clients include NTPC and Adani. We fly radiometric thermal and colour cameras together, plan flights to the IEC TS 62446-3 conditions (irradiance, cloud, wind and resolution), and record the conditions with every flight. Each anomaly is classified, ranked and tied to its table, string and module, so your O&M team can go straight to it. The report follows the checklist in our guide on what a solar thermography report should include .
-See our drone thermal survey service and power and energy work .
+See our drone solar plant inspection service, DATA PKT Solar Intelligence (the client web portal our results are delivered on), our checklist of what a solar thermography report should contain , and our power and energy work .
 ## Sources
 - IEC TS 62446-3:2017, Photovoltaic systems: Outdoor infrared thermography (preview). vde-verlag.de
 - Teledyne FLIR, Thermal inspection of solar panels: IEC TS 62446-3 conditions. flir.ca
@@ -4320,8 +4368,8 @@ Solar
 ### Drone vs manual solar panel inspection
 Coverage, speed, what each finds, IEC TS 62446-3 conditions and the drone-first workflow for O&M teams.
 Solar
-### Solar plant drone thermography: what the report should include
-Flight conditions, IEC TS 62446-3, defect types, severity and what a usable inspection report contains.
+### What a solar thermography report should contain
+A 16-item checklist under IS 16960 (Part 3) / IEC TS 62446-3: conditions, camera, anomaly locations, classes of abnormality and actions.
 Power lines
 ### Transmission line drone inspection vs foot patrol
 Drone, foot patrol or helicopter: what each finds, thermal hotspot severity, tree clearance by voltage and how to plan it.
@@ -4884,7 +4932,7 @@ Our guide to drone survey deliverables explains what each output is for, and our
 ## What decides the cost
 For a solar site, the main cost factors are the area and whether it is one block or several, the accuracy and GSD required, the amount of ground control, vegetation cover (which decides whether LiDAR is needed), the deliverables and the location. Our page on what decides drone survey cost explains each one.
 ## Where DATA PKT fits
-We fly drone photogrammetry and LiDAR on DGPS ground control and process the data with our in-house GIS team into the DTM, contours, CAD and GIS layers listed above. Once the plant is built and running, the next survey it needs is usually an O&M one: see our solar plant drone thermography service, where our thermal team includes a thermographer certified to ISO 9712 Level 2. Send us the site KML and the outputs your design team needs.
+We fly drone photogrammetry and LiDAR on DGPS ground control and process the data with our in-house GIS team into the DTM, contours, CAD and GIS layers listed above. Once the plant is built and running, the next survey it needs is usually an O&M one: see our drone solar plant inspection service, where our thermal team includes a thermographer certified to ISO 9712 Level 2, results are delivered on DATA PKT Solar Intelligence , and our checklist explains what a solar thermography report should contain . Send us the site KML and the outputs your design team needs.
 ## Sources
 - International Finance Corporation (World Bank Group), Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide, 2015 (sections 2.4.1, 3.4.1, 5.5, 6.3). ppp.worldbank.org
 - KSPDCL, Solar Park of 2000 MW Capacity in the State of Karnataka: Detailed Project Report, December 2015 (sections 8.4.6, 9.1.1, 9.2). cdkn.org
@@ -5610,7 +5658,7 @@ These are DATA PKT's requirements going forward, for our own crews and for partn
 - Flight logs and mission files delivered with the data, so that every block can be traced to how it was flown.
 ## Where the project stands
 The partner has agreed to re-fly the areas DATA PKT identified. The thermography analysis and report are prepared only from data that passes the same checks.
-See the service: solar plant drone thermography and thermal surveys .
+See the service: drone solar plant inspection .
 Send us the plant layout KML and the outputs you need. We reply with a survey plan and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions
@@ -5723,6 +5771,20 @@ Solar Intelligence runs our drone solar plant inspection service. See also how w
 ## Sources
 - Bureau of Indian Standards, IS 16960 (Part 3):2020 / IEC 62446-3:2017, Photovoltaic (PV) systems: Requirements for testing, documentation and maintenance, Part 3: Photovoltaic modules and plants, outdoor infrared thermography; degree of equivalence: identical under dual numbering. services.bis.gov.in
 - IEC TS 62446-3:2017, Photovoltaic (PV) systems: Part 3: Photovoltaic modules and plants, outdoor infrared thermography. webstore.iec.ch
+## On this page
+- How it works
+- Survey inputs
+- Office app
+- Expert review
+- IS 16960 standard
+- Reports
+- Client web portal
+- Drone and ground team
+- Getting access
+- FAQ
+Existing clients sign in with the ID from their project administrator.
+Send an enquiry
+Client sign-in
 Planning a thermography survey of your solar plant? Send us the plant capacity, location and layout (KML or CAD). We reply with a scope and quote.
 Send an enquiry WhatsApp +91 8448559100
 ## Frequently asked questions

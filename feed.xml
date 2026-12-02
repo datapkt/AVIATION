@@ -4,7 +4,7 @@
   <id>https://datapkt.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://datapkt.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://datapkt.com/insights/"/>
-  <updated>2026-11-25T00:00:00+05:30</updated>
+  <updated>2026-12-02T00:00:00+05:30</updated>
   <author>
     <name>DATA PKT team</name>
     <uri>https://datapkt.com/</uri>
@@ -130,12 +130,12 @@
     <summary type="text">ESP full form in railways: Engineering Scale Plan. What an ESP drawing must show, the scales used, who prepares it and how a drone survey produces one.</summary>
   </entry>
   <entry>
-    <title>Solar plant drone thermography: what the inspection report should include</title>
+    <title>What a solar thermography report should contain (IS 16960 / IEC TS 62446-3 checklist)</title>
     <link rel="alternate" type="text/html" href="https://datapkt.com/insights/solar-plant-drone-thermography-report.html"/>
     <id>https://datapkt.com/insights/solar-plant-drone-thermography-report.html</id>
     <published>2026-10-26T00:00:00+05:30</published>
-    <updated>2026-11-24T00:00:00+05:30</updated>
-    <summary type="text">A checklist for solar PV drone thermography: flight conditions, IEC TS 62446-3, defect types, severity and what a usable inspection report contains.</summary>
+    <updated>2026-12-02T00:00:00+05:30</updated>
+    <summary type="text">Checklist of what a solar thermography report should contain under IS 16960 (Part 3) / IEC TS 62446-3: conditions, camera, anomalies, classes, actions.</summary>
   </entry>
   <entry>
     <title>How accurate is a drone survey? GSD, GCPs and RTK explained</title>
