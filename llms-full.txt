@@ -84,6 +84,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 - [Transmission line and substation survey and design](https://datapkt.com/transmission-line-substation-design.html): alternate routes and feasibility report, drone maps on khasra maps for land acquisition, detailed route survey with tower spotting, substation GAD and SLD
 - [Transmission line survey](https://datapkt.com/transmission-line-survey.html): route surveys for new overhead lines (33 kV to 765 kV scope); three alternate routes mapped by drone photogrammetry and compared on khasra maps; right of way; detailed survey with profile, tower spotting, tower and crossing schedules; deliverables and formats; about 100 km of corridor a day per drone team
 - [Drone transmission line inspection services](https://datapkt.com/transmission-line-drone-inspection.html): inspection of energised lines; patrol vs detailed tower inspection; zoom visual, radiometric thermal and LiDAR; hotspot grading (ANSI/NETA bands, 40%+ load); span-wise clearance measured against the owner's thresholds; tower-wise defect register; 10 to 15 towers a day per crew
+- [Wind turbine and chimney drone inspection](https://datapkt.com/wind-turbine-chimney-drone-inspection.html): close-up visual and radiometric thermal inspection of wind turbine blades, towers and nacelles, and of RCC and steel chimneys and stacks; defect register with location, severity and action; owner decides fitness for service
 - [Landslide and slope stability investigation and protection design](https://datapkt.com/landslide-slope-stability.html): drone LiDAR, seismic refraction tomography and geological mapping (RMR, GSI, SMR) in one ground model; stability analysis, hazard zonation and slope protection design
 - [Seismic refraction survey and tomography (SRT)](https://datapkt.com/seismic-refraction-survey.html): soil thickness, depth to rock and weak zones for slopes, roads, tunnels, dams and foundations, read with drone LiDAR
 
@@ -5518,6 +5519,9 @@ Inspection
 ### Transmission line drone inspection
 Close-up visual and thermal inspection of energised lines, LiDAR clearance and a tower-wise defect register.
 Inspection
+### Wind turbine and chimney inspection
+Close-up visual and thermal drone inspection of turbine blades and towers, and of RCC and steel chimneys.
+Inspection
 ### Transmission line inspection guide
 Drone, foot patrol or helicopter: what each finds, hotspot severity, tree clearance by voltage and how to plan it.
 ## Sectors
@@ -5968,3 +5972,66 @@ Q: Which voltage levels do you survey?
 Our route survey scope covers new overhead lines from 33 kV up to 765 kV, single and double circuit, plus LILO and tap-off lines. Right-of-way width, clearances and tower types change with voltage; the survey method stays the same.
 Q: How fast is a drone route survey?
 One drone team maps about 100 km of linear corridor a day by photogrammetry. The detailed survey of the approved route uses DGPS, total station and levelling for the profile and crossings, and its pace depends on terrain and access.
+
+=== https://datapkt.com/wind-turbine-chimney-drone-inspection.html ===
+Home / Services / Wind turbine and chimney inspection
+Service · Power and industry
+# Wind Turbine and Chimney Drone Inspection in India
+Close-up visual and thermal inspection of wind turbine blades and towers, and of RCC and steel chimneys and stacks, with every defect located, photographed and graded.
+By the DATA PKT survey and inspection team · Published 3 December 2026
+In short: we inspect wind turbines and industrial chimneys by drone, so nobody has to climb or hang on ropes to see the surface. The drone photographs every blade, tower section or chimney band from close range, a radiometric thermal camera finds hidden warm or cold patches, and each finding goes into a register with its location, photo, severity and the action we recommend.
+## What does a drone wind turbine inspection cover?
+A blade inspection photographs both faces and both edges of every blade, root to tip, with the rotor stopped and each blade parked in turn. Typical findings are leading-edge erosion, cracks in the coating or laminate, lightning-receptor damage, edge splits and contamination. The tower and nacelle exterior are flown in the same visit.
+- Blades: leading-edge erosion, surface cracks, chips, lightning strike marks and receptor damage, trailing-edge splits, signs of delamination visible at the surface.
+- Tower: coating loss, corrosion, flange and bolt areas visible from outside, door and platform condition.
+- Nacelle and hub exterior: cover damage, oil streaks, the condition of lights and of the met mast where fitted.
+## What does a drone chimney inspection cover?
+A chimney inspection maps the outer shell from the base to the top in bands, so every crack, spall and patch of exposed steel can be located by height and bearing. A thermal survey of the running chimney shows warm patches where the inner lining or refractory may be damaged. Platforms, ladders, lights and the top are photographed close up.
+- RCC chimneys: cracks, spalling, exposed or corroded reinforcement, honeycombing and earlier repairs.
+- Steel chimneys and stacks: corrosion, coating loss, bulges, damaged stays and flanges.
+- Fittings: aviation obstruction lights, lightning conductors, platforms, ladders and the cap or top band.
+## What does each sensor find?
+A high-zoom visual camera finds what is on the surface; a radiometric thermal camera finds temperature differences that point to damage underneath. Most inspections use both, and the scope says which applies to each asset.
+Sensor | Wind turbine | Chimney | Limits
+High-zoom visual | Erosion, cracks, chips, lightning marks, edge splits | Cracks, spalling, exposed steel, corrosion, fittings | Sees only the outer surface
+Radiometric thermal | Some subsurface defects, when the blade surface is heating or cooling evenly | Warm patches from damaged lining or refractory, with the plant running | Needs the right weather and operating condition; a thermal finding is a pointer for a closer check
+## Does the turbine or the plant have to stop?
+A blade inspection needs the rotor stopped and locked by the site team, with each blade turned to the flight position. A chimney thermal survey needs the plant running, because a damaged lining only shows on the outside when hot gas is flowing. Close flights near the chimney top are planned with the plant's permit-to-work and safety team.
+## How we work
+- Scope: you send the asset list, drawings or turbine model, and what you need found. We agree the sensors, the defect categories and the report format.
+- Airspace and permits: every site is checked on the Digital Sky airspace map under the Drone Rules, 2021, and site permits are arranged with your safety team. [4]
+- Flight: the asset is flown in a fixed pattern so every part is covered and every photo can be traced to its position.
+- Analysis: each finding is located, measured where the photo allows, graded and given a recommended action. Thermal images are read by our thermal team, which includes a thermographer certified to ISO 9712 Level 2.
+- Report: the defect register, the graded images and the full photo set are handed over in the agreed format.
+## What you receive
+Deliverable | What it shows | Typical format
+Defect register | Each finding with location, photo, size where measurable, severity and action | Excel and PDF
+Graded thermal images | Warm or cold patches with temperatures and the criteria used | Radiometric JPEG and PDF
+Location sketch | Blade position from the root, or chimney height and bearing, for each finding | PDF
+Full photo set | Every image, named by asset and position | JPEG
+## Which standards do the reports refer to?
+The report uses the defect categories and limits you give us. For blades, owners usually work to the turbine maker's manual; the design of blades is covered by standards such as DNV-ST-0376. [1] For chimneys, the design of reinforced concrete chimneys in India is covered by IS 4998:2015 and of steel chimneys by IS 6533. [2] [3] We report what we see; the fitness-for-service decision stays with your engineer.
+## What we do not do
+- Repairs, rope access or work at height on the asset.
+- Internal blade inspection, or ultrasonic and other contact tests.
+- Structural design checks or certification of the turbine or chimney.
+## What we can show you
+We are adding wind turbine and chimney inspection to the drone and thermal inspection work we already do for solar plants and transmission lines. Ask us for a sample thermal report and a sample defect register from that work, so you can see the format before you award an inspection.
+## Sources
+- DNV, DNV-ST-0376 Rotor blades for wind turbines, edition 2024-04. www.dnv.com
+- Bureau of Indian Standards, IS 4998:2015, Design of reinforced concrete chimneys: Criteria (third revision). www.services.bis.gov.in
+- Bureau of Indian Standards, IS 6533, Code of practice for design and construction of steel chimneys. www.services.bis.gov.in
+- Ministry of Civil Aviation, Drone Rules, 2021, and the Digital Sky airspace map. digitalsky.dgca.gov.in
+Send us the site, the asset list and what you need found. We reply with a scope and quote.
+Send an enquiry WhatsApp +91 8448559100
+## Frequently asked questions
+Q: Can a drone inspect wind turbine blades?
+Yes. A drone photographs each blade from close range on both faces and both edges, from root to tip, while the turbine is stopped and the blade is parked in position. Each photo is tagged to the turbine, the blade and the distance from the root, so a defect can be found again by the repair crew.
+Q: Does the turbine have to stop for the inspection?
+For the blade inspection, yes. The rotor is stopped and locked by the site team under its own procedure, and each blade is turned in turn to the position the flight needs. Tower and nacelle exteriors can often be flown with less downtime. The turbine owner decides the stop window.
+Q: Does the chimney need to be shut down?
+Not for a thermal survey. Thermal imaging of a chimney shell works best while the plant is running, because a damaged lining or refractory shows up as a warm patch on the outside. A close visual inspection of the top and the platforms is planned with the plant's permit-to-work and safety team.
+Q: What do we receive after the inspection?
+A defect register with a photo, location, size where it can be measured, severity and recommended action for each finding, graded thermal images where thermal is in scope, and the full photo set. Formats are agreed in the scope so the data fits your maintenance system.
+Q: Do you certify the structure as safe?
+No. We find, locate, photograph and grade what is visible from the outside. Whether a blade or chimney is fit for service is decided by the owner's engineer or the turbine maker, using our findings together with their own design data and any tests they order.
