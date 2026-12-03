@@ -45,6 +45,7 @@ Projects across India from our Gurugram office. Remote GIS data processing is of
 ## Key pages
 - [Home](https://datapkt.com/): drone survey, LiDAR, photogrammetry, thermal inspection and DPR inputs across India; company numbers and FAQs
 - [About](https://datapkt.com/about.html): company facts (founded 14 September 2020, NHAI empanelment in three zones, DIPP recognition), how a project runs, sectors and clients
+- [DATA PKT Aviation is now DATA PKT Infra & Geomatics](https://datapkt.com/data-pkt-aviation-is-now-data-pkt-infra-geomatics.html): name change in November 2026; same legal entity DATAPKT Private Limited, address, phone and email
 - [Editorial standards](https://datapkt.com/editorial-standards.html): how the guides are written: team byline, outside facts linked to sources, standards named by number and edition, only approved company figures, clients named only where permitted, published and updated dates, no sponsored content, no published prices, and how to report an error
 - [Services](https://datapkt.com/services.html): every service on one page, grouped into survey and mapping, infrastructure (highways, railways and ESPs, transmission design, slope stability), inspection (solar thermography, power), sectors, and tools and guides
 - [NHAI drone survey for highways and roads](https://datapkt.com/highways-and-roadways.html): NHAI's monthly drone video rule and our empanelment for it; drone and DGPS survey for highway DPRs, progress monitoring, videography and road mapping; 3 lakh+ km of highway data in six years
@@ -160,7 +161,7 @@ Including NTPC and Adani
 Office
 434, 4th Floor, JMD Megapolis, Sohna Road, Sector 48, Gurugram 122018
 Former name
-Formerly known as DATA PKT Aviation
+Renamed from DATA PKT Aviation in November 2026 ( announcement )
 ## What we do
 We collect accurate data about the ground and the assets on it, and turn it into drawings, GIS layers and reports that engineers and owners can use. We survey, map and design for infrastructure projects; we do not construct them.
 - Drone and DGPS topographic surveys for highways, roads, railways, canals and industrial sites
@@ -696,7 +697,7 @@ Deliverables: include geotagged high-resolution visible and thermal infrared ima
 ## Wind Farms
 Drones are becoming a crucial component of managing, operating, and preserving wind farms. Using drones instead of traditional inspection makes inspecting rotor blades simple. In one published case study, a drone inspection took about 45 minutes per turbine, against 3 to 6 hours for a rope-access inspection ( DJI Enterprise ).
 Wind turbine blade inspection methods include both surface and subsurface techniques. Surface inspections use visual technologies like sensors and drones to detect fractures, erosion, lightning, and bird strikes. Early detection enables efficient corrective maintenance. Sub-surface examinations use non-destructive methods such as thermal imaging, ultrasound, and electromagnetic waves to detect structural faults in the blades' internal structure, such as damaged shear webs and bonding erosion. Internal inspections, which require professionals to physically climb into the blades, are limited due to height, safety, and efficiency limits, leaving a considerable fraction uninspected, particularly in offshore wind farms.
-Our drone inspections detect a wide range of faults in wind turbine blades.
+Our drone inspections detect a wide range of faults in wind turbine blades; see wind turbine and chimney drone inspection .
 Deliverables: We provide site feasibility and topography survey reports, Higher-resolution visual inspections, Ortho-mosaic, Digital surface model, Digital terrain model with elevation data, a Contour map of the site and a 3D Model with cloud point.
 ## Nuclear Power Plants
 Drones play a crucial role in enhancing safety and efficiency at nuclear power stations by providing an effective means of managing potential leaks and assessing equipment integrity without exposing personnel to dangerous levels of radiation. Following natural disasters and weather events, such as hurricanes or earthquakes, nuclear power stations may face structural damage or operational disruptions. In these situations, drone inspections let teams assess damage quickly without sending people into hazardous areas. This is particularly significant considering the potential catastrophic consequences of even minor damage to nuclear facilities.
@@ -6035,3 +6036,24 @@ Q: What do we receive after the inspection?
 A defect register with a photo, location, size where it can be measured, severity and recommended action for each finding, graded thermal images where thermal is in scope, and the full photo set. Formats are agreed in the scope so the data fits your maintenance system.
 Q: Do you certify the structure as safe?
 No. We find, locate, photograph and grade what is visible from the outside. Whether a blade or chimney is fit for service is decided by the owner's engineer or the turbine maker, using our findings together with their own design data and any tests they order.
+
+=== https://datapkt.com/data-pkt-aviation-is-now-data-pkt-infra-geomatics.html ===
+Home / About / Name change
+Company news
+# DATA PKT Aviation Is Now DATA PKT Infra & Geomatics
+In November 2026 we changed our name from DATA PKT Aviation to DATA PKT Infra & Geomatics. The company behind it, DATAPKT Private Limited, is the same.
+By DATAPKT Private Limited · Published 3 December 2026
+In short: DATA PKT Aviation changed its name to DATA PKT Infra & Geomatics in November 2026. Only the trading name has changed. The legal entity remains DATAPKT Private Limited, with the same team, office in Sector 48, Gurugram, phone number +91 8448559100 and email consult@datapkt.com.
+## Why did DATA PKT change its name?
+When the company was founded in 2020, the name described the drones we fly. Today our work is surveys, mapping, GIS and design for highways, railways, power lines, solar plants and other infrastructure, and the drone is one of several tools we use. DATA PKT Infra & Geomatics describes that work: infrastructure, and the measurement and mapping of land and assets.
+## What stays the same?
+- The company: DATAPKT Private Limited, founded on 14 September 2020.
+- Address: 434, 4th Floor, JMD Megapolis, Sohna Road, Sector 48, Gurugram, Haryana 122018.
+- Contact: +91 8448559100 and consult@datapkt.com.
+- Website: datapkt.com.
+## Which old names might you still see?
+Older documents, directory listings and social media pages may still show DATA PKT Aviation or DATAPKT Aviation . Both refer to the same company. We are updating our profiles and listings to the new name.
+## Who do I contact about the change?
+Write to consult@datapkt.com or call +91 8448559100. For anything about our services, see the services page or the about page .
+Questions about the name change, or about a project?
+Contact us WhatsApp +91 8448559100
